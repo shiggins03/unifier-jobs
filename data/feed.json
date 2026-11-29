@@ -1,16 +1,16 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "new_window_days": 7,
   "warnings": [
-    "workday:JLL: fetch failing (3 runs)",
-    "workday:Mass General Brigham: fetch failing (6 runs)",
-    "workday:Intel: fetch failing (3 runs)",
-    "workday:Johnson & Johnson: fetch failing (6 runs)",
-    "workday:Moss: fetch failing (15 runs)",
-    "workday:Duke Energy: fetch failing (15 runs)",
-    "workday:AT&T: fetch failing (7 runs)",
-    "workday:Cleveland Clinic: fetch failing (3 runs)",
-    "workday:Booz Allen Hamilton: fetch failing (11 runs)"
+    "workday:JLL: fetch failing (4 runs)",
+    "workday:STV: fetch failing (3 runs)",
+    "workday:Micron: fetch failing (3 runs)",
+    "workday:Johnson & Johnson: fetch failing (7 runs)",
+    "workday:Moss: fetch failing (16 runs)",
+    "workday:Duke Energy: fetch failing (16 runs)",
+    "workday:AT&T: fetch failing (8 runs)",
+    "workday:Cleveland Clinic: fetch failing (4 runs)",
+    "workday:Booz Allen Hamilton: fetch failing (12 runs)"
   ],
   "roster": [
     {
@@ -3732,23 +3732,6 @@
       "has_desc": true
     },
     {
-      "id": "af709386c2d4df15",
-      "kind": "direct",
-      "company": "Bechtel",
-      "title": "Life Safety System, Pfisterer, Fiber - Subcontract Technical Representative (STR)",
-      "location": "New Albany, Ohio, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=299179&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-09-14T20:21:44.239+0000",
-      "comp": null,
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-09-15",
-      "role": "field",
-      "has_desc": true
-    },
-    {
       "id": "0ce7ef849dac7b38",
       "kind": "direct",
       "company": "Bechtel",
@@ -4848,7 +4831,7 @@
       "title": "Senior Digital Project Manager",
       "location": "US-WA-Remote",
       "url": "https://consertus.wd501.myworkdayjobs.com/en-US/consertuscareers/job/US-WA-Remote/Senior-Digital-Project-Manager_JR1706",
-      "posted_date": "Posted 29 Days Ago",
+      "posted_date": "Posted 30 Days Ago",
       "comp": "Compensation range based on skills, education, experience and geographic location: $140,000–$180,000",
       "tier": 1,
       "status": "active",
@@ -5326,7 +5309,7 @@
       "title": "Technical Manager",
       "location": "US-FL-Remote",
       "url": "https://consertus.wd501.myworkdayjobs.com/en-US/consertuscareers/job/US-FL-Remote/Technical-Manager_JR1743",
-      "posted_date": "Posted 9 Days Ago",
+      "posted_date": "Posted 10 Days Ago",
       "comp": null,
       "tier": 1,
       "status": "active",
@@ -5620,9 +5603,7 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "first_seen": "2026-11-28",
       "role": "systems",
       "has_desc": true
@@ -7688,6 +7669,22 @@
       "flags": [],
       "first_seen": "2026-09-14",
       "role": "unclear"
+    },
+    {
+      "id": "af709386c2d4df15",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "Life Safety System, Pfisterer, Fiber - Subcontract Technical Representative (STR)",
+      "location": "New Albany, Ohio, United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=299179&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-09-14T20:21:44.239+0000",
+      "comp": null,
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-11-29",
+      "flags": [],
+      "first_seen": "2026-09-15",
+      "role": "field"
     },
     {
       "id": "acdc6850fadd0ff1",
