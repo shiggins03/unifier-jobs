@@ -1,16 +1,13 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "new_window_days": 7,
   "warnings": [
-    "workday:JLL: fetch failing (4 runs)",
-    "workday:STV: fetch failing (3 runs)",
-    "workday:Micron: fetch failing (3 runs)",
-    "workday:Johnson & Johnson: fetch failing (7 runs)",
-    "workday:Moss: fetch failing (16 runs)",
-    "workday:Duke Energy: fetch failing (16 runs)",
-    "workday:AT&T: fetch failing (8 runs)",
-    "workday:Cleveland Clinic: fetch failing (4 runs)",
-    "workday:Booz Allen Hamilton: fetch failing (12 runs)"
+    "workday:JLL: fetch failing (5 runs)",
+    "workday:STV: fetch failing (4 runs)",
+    "workday:Moss: fetch failing (17 runs)",
+    "workday:Duke Energy: fetch failing (17 runs)",
+    "workday:AT&T: fetch failing (9 runs)",
+    "workday:Booz Allen Hamilton: fetch failing (13 runs)"
   ],
   "roster": [
     {
@@ -3571,7 +3568,9 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [],
+      "flags": [
+        "long-posted"
+      ],
       "first_seen": "2026-09-02",
       "role": "field",
       "has_desc": true
@@ -3588,7 +3587,9 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [],
+      "flags": [
+        "long-posted"
+      ],
       "first_seen": "2026-09-02",
       "role": "field",
       "has_desc": true
@@ -3848,6 +3849,23 @@
       "flags": [],
       "first_seen": "2026-09-25",
       "role": "controls",
+      "has_desc": true
+    },
+    {
+      "id": "e2a2f73f8d384e71",
+      "kind": "direct",
+      "company": "Luster National",
+      "title": "Quality Manager",
+      "location": "Sacramento, California, United States",
+      "url": "https://job-boards.greenhouse.io/lusternational/jobs/5493029008",
+      "posted_date": "2026-11-30T12:17:45-05:00",
+      "comp": "Salary: $110k-$185k/year ($53-$89/hour)",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [],
+      "first_seen": "2026-09-25",
+      "role": "field",
       "has_desc": true
     },
     {
@@ -5293,7 +5311,7 @@
       "location": "Remote - US Based, United States",
       "url": "https://apply.clearcompany.com/projectp?jobId=5fe8c4f5-0048-53ca-850f-d42d0d0bb976",
       "posted_date": null,
-      "comp": "Salary Range: $130,000-$140,000 per year/ On-Target Earnings (OTE): $255,000–$28",
+      "comp": "Salary Range: $130,000-$175,000 per year/ On-Target Earnings (OTE): $255,000–$28",
       "tier": 1,
       "status": "active",
       "gone_date": null,
@@ -5606,6 +5624,63 @@
       "flags": [],
       "first_seen": "2026-11-28",
       "role": "systems",
+      "has_desc": true
+    },
+    {
+      "id": "95e0f72e1af1b2fc",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "DSCS Specialist",
+      "location": "Millersport, Ohio, United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=301682&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-11-30T20:47:31.473+0000",
+      "comp": null,
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-11-30",
+      "role": "unclear",
+      "has_desc": true
+    },
+    {
+      "id": "8368ff986fb5c303",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "Construction Coordinator",
+      "location": "United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=301545&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-11-25T14:03:31.572+0000",
+      "comp": null,
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-11-30",
+      "role": "unclear",
+      "has_desc": true
+    },
+    {
+      "id": "2b91b9f9fdeabd9e",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "Pre-Commissioning Field Specialist",
+      "location": "Brownsville, Texas, United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=301695&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-11-28T01:05:06.292+0000",
+      "comp": null,
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-11-30",
+      "role": "field",
       "has_desc": true
     },
     {
@@ -8135,22 +8210,6 @@
       "flags": [],
       "first_seen": "2026-09-25",
       "role": "controls"
-    },
-    {
-      "id": "e2a2f73f8d384e71",
-      "kind": "direct",
-      "company": "Luster National",
-      "title": "Quality Manager",
-      "location": "Sacramento, California, United States",
-      "url": "https://job-boards.greenhouse.io/lusternational/jobs/5434602008",
-      "posted_date": "2026-09-25T11:34:49-04:00",
-      "comp": "Salary: $110k-$185k/year ($53-$89/hour)",
-      "tier": 1,
-      "status": "gone",
-      "gone_date": "2026-11-23",
-      "flags": [],
-      "first_seen": "2026-09-25",
-      "role": "field"
     },
     {
       "id": "55837f23ff2e3f56",
