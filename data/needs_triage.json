@@ -2867,5 +2867,19 @@
     "note": "unknown employer — find direct posting, propose tier",
     "source": "adzuna",
     "first_seen": "2026-11-28"
+  },
+  {
+    "company": "Meta",
+    "url": "https://www.metacareers.com/profile/job_details/1812981103146688/",
+    "note": "employer's own search matched 'unifier' but posting text unavailable — verify: Data Analyst - Security, Integrity, and Investigations",
+    "source": "meta_graphql:Meta",
+    "first_seen": "2026-12-02"
+  },
+  {
+    "company": "Meta",
+    "url": "https://www.metacareers.com/profile/job_details/1137367475741454/",
+    "note": "employer's own search matched 'unifier' but posting text unavailable — verify: Embedded Software Engineer",
+    "source": "meta_graphql:Meta",
+    "first_seen": "2026-12-02"
   }
 ]

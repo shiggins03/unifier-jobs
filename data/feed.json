@@ -1,13 +1,14 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "new_window_days": 7,
   "warnings": [
-    "workday:JLL: fetch failing (5 runs)",
-    "workday:STV: fetch failing (4 runs)",
-    "workday:Moss: fetch failing (17 runs)",
-    "workday:Duke Energy: fetch failing (17 runs)",
-    "workday:AT&T: fetch failing (9 runs)",
-    "workday:Booz Allen Hamilton: fetch failing (13 runs)"
+    "workday:JLL: fetch failing (6 runs)",
+    "workday:STV: fetch failing (5 runs)",
+    "workday:PwC: fetch failing (3 runs)",
+    "workday:Moss: fetch failing (18 runs)",
+    "workday:Duke Energy: fetch failing (18 runs)",
+    "workday:AT&T: fetch failing (10 runs)",
+    "workday:Booz Allen Hamilton: fetch failing (14 runs)"
   ],
   "roster": [
     {
@@ -3244,6 +3245,20 @@
       "note": "unknown employer — find direct posting, propose tier",
       "source": "adzuna",
       "first_seen": "2026-11-28"
+    },
+    {
+      "company": "Meta",
+      "url": "https://www.metacareers.com/profile/job_details/1812981103146688/",
+      "note": "employer's own search matched 'unifier' but posting text unavailable — verify: Data Analyst - Security, Integrity, and Investigations",
+      "source": "meta_graphql:Meta",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "company": "Meta",
+      "url": "https://www.metacareers.com/profile/job_details/1137367475741454/",
+      "note": "employer's own search matched 'unifier' but posting text unavailable — verify: Embedded Software Engineer",
+      "source": "meta_graphql:Meta",
+      "first_seen": "2026-12-02"
     }
   ],
   "jobs": [
@@ -3394,6 +3409,23 @@
       "has_desc": true
     },
     {
+      "id": "567408d36e24d283",
+      "kind": "direct",
+      "company": "Deloitte",
+      "title": "US E-Consulting Services – Manager – S&T/Strategy/I&RE – Capital Projects (Project Delivery) – FY27 – 354009 – OK",
+      "location": null,
+      "url": "https://apply.deloitte.com/careers/JobDetail/Capital-Projects-Manager-Project-Delivery/354009",
+      "posted_date": "Fri, 29 May 2026 00:00:00 +0000",
+      "comp": "range is $134,500 to $265,100",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [],
+      "first_seen": "2026-07-29",
+      "role": "unclear",
+      "has_desc": true
+    },
+    {
       "id": "827308f08705f2d8",
       "kind": "direct",
       "company": "Turner & Townsend",
@@ -3520,40 +3552,6 @@
       ],
       "first_seen": "2026-08-25",
       "role": "unclear",
-      "has_desc": true
-    },
-    {
-      "id": "3e9bcb8d9f9f341f",
-      "kind": "direct",
-      "company": "Deloitte",
-      "title": "US E-Consulting Services – Sr. Consultant – S&T/Strategy/I&RE – Capital Projects (DBA) – 354006 – OK",
-      "location": null,
-      "url": "https://apply.deloitte.com/careers/JobDetail/Capital-Projects-Senior-Consultant-DBA-PWA/354006",
-      "posted_date": "Fri, 29 May 2026 00:00:00 +0000",
-      "comp": "range is $110,700 to $218,300",
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-09-01",
-      "role": "unclear",
-      "has_desc": true
-    },
-    {
-      "id": "7502be7141f16ad9",
-      "kind": "direct",
-      "company": "Deloitte",
-      "title": "US E-Consulting Services – Sr. Consultant – S&T/Strategy/I&RE – Capital Projects (Procore) – 354008 – OK",
-      "location": null,
-      "url": "https://apply.deloitte.com/careers/JobDetail/Capital-Projects-Technical-Senior-Consultant-Procore-Implementation/354008",
-      "posted_date": "Fri, 29 May 2026 00:00:00 +0000",
-      "comp": "range is $110,700 to $218,300",
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-09-01",
-      "role": "systems",
       "has_desc": true
     },
     {
@@ -3903,23 +3901,6 @@
       "has_desc": true
     },
     {
-      "id": "f5e87e65e01232c8",
-      "kind": "direct",
-      "company": "Bechtel",
-      "title": "Construction Automation",
-      "location": "United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=299353&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-09-22T21:16:57.605+0000",
-      "comp": null,
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-09-30",
-      "role": "unclear",
-      "has_desc": true
-    },
-    {
       "id": "ed9754ae7f432444",
       "kind": "direct",
       "company": "Bechtel",
@@ -4095,8 +4076,8 @@
       "company": "Bechtel",
       "title": "E&I Superintendent",
       "location": "Lake Charles, Louisiana, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=300323&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-10-13T22:11:25.308+0000",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=301049&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-11-13T15:12:01.589+0000",
       "comp": null,
       "tier": 1,
       "status": "active",
@@ -4826,6 +4807,23 @@
       "has_desc": true
     },
     {
+      "id": "415d1e61b5eafa64",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "Lead Piping Superintendent",
+      "location": "Lake Charles, Louisiana, United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=300730&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-10-28T16:10:21.920+0000",
+      "comp": null,
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [],
+      "first_seen": "2026-10-29",
+      "role": "field",
+      "has_desc": true
+    },
+    {
       "id": "93fc11b9f8698f1f",
       "kind": "direct",
       "company": "Amazon",
@@ -4849,7 +4847,7 @@
       "title": "Senior Digital Project Manager",
       "location": "US-WA-Remote",
       "url": "https://consertus.wd501.myworkdayjobs.com/en-US/consertuscareers/job/US-WA-Remote/Senior-Digital-Project-Manager_JR1706",
-      "posted_date": "Posted 30 Days Ago",
+      "posted_date": "Posted 30+ Days Ago",
       "comp": "Compensation range based on skills, education, experience and geographic location: $140,000–$180,000",
       "tier": 1,
       "status": "active",
@@ -5183,23 +5181,6 @@
       "has_desc": true
     },
     {
-      "id": "d48626939bb8e75c",
-      "kind": "direct",
-      "company": "Deloitte",
-      "title": "US E-Consulting Services – Sr. Consultant – S&T/Strategy/I&RE – Capital Projects (Data Centers) – 375824 – OK",
-      "location": null,
-      "url": "https://apply.deloitte.com/careers/JobDetail/Capital-Projects-Senior-Consultant-Data-Centers/375824",
-      "posted_date": "Tue, 17 Nov 2026 00:00:00 +0000",
-      "comp": "range is $110,700 to $218,300",
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-11-18",
-      "role": "unclear",
-      "has_desc": true
-    },
-    {
       "id": "999549214d3a4267",
       "kind": "direct",
       "company": "Luster National",
@@ -5327,7 +5308,7 @@
       "title": "Technical Manager",
       "location": "US-FL-Remote",
       "url": "https://consertus.wd501.myworkdayjobs.com/en-US/consertuscareers/job/US-FL-Remote/Technical-Manager_JR1743",
-      "posted_date": "Posted 10 Days Ago",
+      "posted_date": "Posted 13 Days Ago",
       "comp": null,
       "tier": 1,
       "status": "active",
@@ -5638,9 +5619,7 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "first_seen": "2026-11-30",
       "role": "unclear",
       "has_desc": true
@@ -5657,9 +5636,7 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "first_seen": "2026-11-30",
       "role": "unclear",
       "has_desc": true
@@ -5676,11 +5653,47 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
+      "flags": [],
+      "first_seen": "2026-11-30",
+      "role": "field",
+      "has_desc": true
+    },
+    {
+      "id": "3dbe655a4dfb144e",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "Field Welding Engineer / PWHT Coordinator",
+      "location": "Cheyenne, Wyoming, United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=301739&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-11-30T15:46:31.139+0000",
+      "comp": null,
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
       "flags": [
         "new"
       ],
-      "first_seen": "2026-11-30",
+      "first_seen": "2026-12-02",
       "role": "field",
+      "has_desc": true
+    },
+    {
+      "id": "4e9c504f8e7a9fb0",
+      "kind": "direct",
+      "company": "Consertus",
+      "title": "Change Manager",
+      "location": "US-NY-Brooklyn",
+      "url": "https://consertus.wd501.myworkdayjobs.com/en-US/consertuscareers/job/US-NY-Brooklyn/Change-Manager_JR1751",
+      "posted_date": "Posted Yesterday",
+      "comp": "Compensation Range: $160,000 - $190,000 annually, based on experience and qualifications",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-12-02",
+      "role": "controls",
       "has_desc": true
     },
     {
@@ -6287,22 +6300,6 @@
       "gone_date": "2026-08-12",
       "flags": [],
       "first_seen": "2026-07-28",
-      "role": "unclear"
-    },
-    {
-      "id": "567408d36e24d283",
-      "kind": "direct",
-      "company": "Deloitte",
-      "title": "US E-Consulting Services – Manager – S&T/Strategy/I&RE – Capital Projects (Project Delivery) – FY27 – 354009 – OK",
-      "location": null,
-      "url": "https://apply.deloitte.com/careers/JobDetail/Capital-Projects-Manager-Project-Delivery/354009",
-      "posted_date": "Fri, 29 May 2026 00:00:00 +0000",
-      "comp": "range is $134,500 to $265,100",
-      "tier": 1,
-      "status": "gone",
-      "gone_date": "2026-09-20",
-      "flags": [],
-      "first_seen": "2026-07-29",
       "role": "unclear"
     },
     {
@@ -7328,6 +7325,38 @@
       "role": "systems"
     },
     {
+      "id": "3e9bcb8d9f9f341f",
+      "kind": "direct",
+      "company": "Deloitte",
+      "title": "US E-Consulting Services – Sr. Consultant – S&T/Strategy/I&RE – Capital Projects (DBA) – 354006 – OK",
+      "location": null,
+      "url": "https://apply.deloitte.com/careers/JobDetail/Capital-Projects-Senior-Consultant-DBA-PWA/354006",
+      "posted_date": "Fri, 29 May 2026 00:00:00 +0000",
+      "comp": "range is $110,700 to $218,300",
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-02",
+      "flags": [],
+      "first_seen": "2026-09-01",
+      "role": "unclear"
+    },
+    {
+      "id": "7502be7141f16ad9",
+      "kind": "direct",
+      "company": "Deloitte",
+      "title": "US E-Consulting Services – Sr. Consultant – S&T/Strategy/I&RE – Capital Projects (Procore) – 354008 – OK",
+      "location": null,
+      "url": "https://apply.deloitte.com/careers/JobDetail/Capital-Projects-Technical-Senior-Consultant-Procore-Implementation/354008",
+      "posted_date": "Fri, 29 May 2026 00:00:00 +0000",
+      "comp": "range is $110,700 to $218,300",
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-02",
+      "flags": [],
+      "first_seen": "2026-09-01",
+      "role": "systems"
+    },
+    {
       "id": "6e695f7c7a2ba0e0",
       "kind": "direct",
       "company": "Deloitte",
@@ -8322,6 +8351,22 @@
       "flags": [],
       "first_seen": "2026-09-30",
       "role": "controls"
+    },
+    {
+      "id": "f5e87e65e01232c8",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "Construction Automation",
+      "location": "United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=299353&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-09-22T21:16:57.605+0000",
+      "comp": null,
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-02",
+      "flags": [],
+      "first_seen": "2026-09-30",
+      "role": "unclear"
     },
     {
       "id": "ca78d81c148710ed",
@@ -9387,22 +9432,6 @@
       "role": "systems"
     },
     {
-      "id": "415d1e61b5eafa64",
-      "kind": "direct",
-      "company": "Bechtel",
-      "title": "Lead Piping Superintendent",
-      "location": "Lake Charles, Louisiana, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=300730&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-10-28T16:10:21.920+0000",
-      "comp": null,
-      "tier": 1,
-      "status": "gone",
-      "gone_date": "2026-11-28",
-      "flags": [],
-      "first_seen": "2026-10-29",
-      "role": "field"
-    },
-    {
       "id": "be831859571ef67a",
       "kind": "direct",
       "company": "Bechtel",
@@ -9670,6 +9699,22 @@
       "tier": 1,
       "status": "gone",
       "gone_date": "2026-11-25",
+      "flags": [],
+      "first_seen": "2026-11-18",
+      "role": "unclear"
+    },
+    {
+      "id": "d48626939bb8e75c",
+      "kind": "direct",
+      "company": "Deloitte",
+      "title": "US E-Consulting Services – Sr. Consultant – S&T/Strategy/I&RE – Capital Projects (Data Centers) – 375824 – OK",
+      "location": null,
+      "url": "https://apply.deloitte.com/careers/JobDetail/Capital-Projects-Senior-Consultant-Data-Centers/375824",
+      "posted_date": "Tue, 17 Nov 2026 00:00:00 +0000",
+      "comp": "range is $110,700 to $218,300",
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-02",
       "flags": [],
       "first_seen": "2026-11-18",
       "role": "unclear"
