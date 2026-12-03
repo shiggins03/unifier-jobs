@@ -2881,5 +2881,12 @@
     "note": "employer's own search matched 'unifier' but posting text unavailable — verify: Embedded Software Engineer",
     "source": "meta_graphql:Meta",
     "first_seen": "2026-12-02"
+  },
+  {
+    "company": "Metropolitan Transportation Authority",
+    "url": "https://www.adzuna.com/land/ad/5936496971?se=HH7btxzv8RGqGOioAjgbcA&utm_medium=api&utm_source=55569923&v=71426BFC31F42817863F7D2C6512DA38C1CE82E4",
+    "note": "roster company not yet fingerprinted — verify ATS endpoint",
+    "source": "adzuna",
+    "first_seen": "2026-12-03"
   }
 ]

@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "new_window_days": 7,
   "warnings": [
-    "workday:JLL: fetch failing (6 runs)",
-    "workday:STV: fetch failing (5 runs)",
-    "workday:PwC: fetch failing (3 runs)",
-    "workday:Moss: fetch failing (18 runs)",
-    "workday:Duke Energy: fetch failing (18 runs)",
-    "workday:AT&T: fetch failing (10 runs)",
-    "workday:Booz Allen Hamilton: fetch failing (14 runs)"
+    "workday:JLL: fetch failing (7 runs)",
+    "workday:STV: fetch failing (6 runs)",
+    "workday:PwC: fetch failing (4 runs)",
+    "workday:Moss: fetch failing (19 runs)",
+    "workday:Duke Energy: fetch failing (19 runs)",
+    "workday:AT&T: fetch failing (11 runs)",
+    "workday:Booz Allen Hamilton: fetch failing (15 runs)"
   ],
   "roster": [
     {
@@ -3259,6 +3259,13 @@
       "note": "employer's own search matched 'unifier' but posting text unavailable — verify: Embedded Software Engineer",
       "source": "meta_graphql:Meta",
       "first_seen": "2026-12-02"
+    },
+    {
+      "company": "Metropolitan Transportation Authority",
+      "url": "https://www.adzuna.com/land/ad/5936496971?se=HH7btxzv8RGqGOioAjgbcA&utm_medium=api&utm_source=55569923&v=71426BFC31F42817863F7D2C6512DA38C1CE82E4",
+      "note": "roster company not yet fingerprinted — verify ATS endpoint",
+      "source": "adzuna",
+      "first_seen": "2026-12-03"
     }
   ],
   "jobs": [
@@ -3309,25 +3316,6 @@
       "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=294763&jobPipeline=PhenomCareerSite",
       "posted_date": "2026-06-29T11:16:32.799+0000",
       "comp": "Salary Range: $105,000- $160,200 annually (salary range is based on market data;",
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [
-        "long-posted"
-      ],
-      "first_seen": "2026-07-17",
-      "role": "field",
-      "has_desc": true
-    },
-    {
-      "id": "e90f20f280d14e0a",
-      "kind": "direct",
-      "company": "Bechtel",
-      "title": "Instrument Field Engineer",
-      "location": "Lake Charles, Louisiana, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=296185&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-06-24T12:21:21.256+0000",
-      "comp": null,
       "tier": 1,
       "status": "active",
       "gone_date": null,
@@ -4076,8 +4064,8 @@
       "company": "Bechtel",
       "title": "E&I Superintendent",
       "location": "Lake Charles, Louisiana, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=301049&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-11-13T15:12:01.589+0000",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=300323&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-10-13T22:11:25.308+0000",
       "comp": null,
       "tier": 1,
       "status": "active",
@@ -4532,23 +4520,6 @@
       "has_desc": true
     },
     {
-      "id": "b68cfd13ae4eb198",
-      "kind": "direct",
-      "company": "Bechtel",
-      "title": "Project Information & Innovation Manager",
-      "location": "Reston, Virginia, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=300472&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-10-20T22:09:13.307+0000",
-      "comp": "Salary Range: $166,260 - $224,960 annually (salary range is based on market data;",
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-10-26",
-      "role": "unclear",
-      "has_desc": true
-    },
-    {
       "id": "70ccd6ca0b0c8841",
       "kind": "direct",
       "company": "Luster National",
@@ -4736,6 +4707,23 @@
       ],
       "first_seen": "2026-10-27",
       "role": "unclear",
+      "has_desc": true
+    },
+    {
+      "id": "abf0c5b9a2666688",
+      "kind": "board",
+      "company": "Metropolitan Transportation Authority",
+      "title": "Unifier-Advanced Software Engineer",
+      "location": "New York City, New York",
+      "url": "https://www.adzuna.com/land/ad/5936496971?se=HH7btxzv8RGqGOioAjgbcA&utm_medium=api&utm_source=55569923&v=71426BFC31F42817863F7D2C6512DA38C1CE82E4",
+      "posted_date": "2026-10-21T04:51:20Z",
+      "comp": "$140,828 - $166,223",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [],
+      "first_seen": "2026-10-27",
+      "role": "systems",
       "has_desc": true
     },
     {
@@ -5308,7 +5296,7 @@
       "title": "Technical Manager",
       "location": "US-FL-Remote",
       "url": "https://consertus.wd501.myworkdayjobs.com/en-US/consertuscareers/job/US-FL-Remote/Technical-Manager_JR1743",
-      "posted_date": "Posted 13 Days Ago",
+      "posted_date": "Posted 14 Days Ago",
       "comp": null,
       "tier": 1,
       "status": "active",
@@ -5670,9 +5658,7 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "first_seen": "2026-12-02",
       "role": "field",
       "has_desc": true
@@ -5684,15 +5670,32 @@
       "title": "Change Manager",
       "location": "US-NY-Brooklyn",
       "url": "https://consertus.wd501.myworkdayjobs.com/en-US/consertuscareers/job/US-NY-Brooklyn/Change-Manager_JR1751",
-      "posted_date": "Posted Yesterday",
+      "posted_date": "Posted 2 Days Ago",
       "comp": "Compensation Range: $160,000 - $190,000 annually, based on experience and qualifications",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [],
+      "first_seen": "2026-12-02",
+      "role": "controls",
+      "has_desc": true
+    },
+    {
+      "id": "54d94713c32dda1e",
+      "kind": "direct",
+      "company": "Luster National",
+      "title": "Senior Scheduler",
+      "location": "New York, New York, United States",
+      "url": "https://job-boards.greenhouse.io/lusternational/jobs/5498581008",
+      "posted_date": "2026-12-02T18:54:41-05:00",
+      "comp": "Salary: $160k-$190k/year ($76-$91/hour)",
       "tier": 1,
       "status": "active",
       "gone_date": null,
       "flags": [
         "new"
       ],
-      "first_seen": "2026-12-02",
+      "first_seen": "2026-12-03",
       "role": "controls",
       "has_desc": true
     },
@@ -5843,6 +5846,24 @@
       "status": "gone",
       "gone_date": "2026-08-22",
       "flags": [],
+      "first_seen": "2026-07-17",
+      "role": "field"
+    },
+    {
+      "id": "e90f20f280d14e0a",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "Instrument Field Engineer",
+      "location": "Lake Charles, Louisiana, United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=296185&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-06-24T12:21:21.256+0000",
+      "comp": null,
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-03",
+      "flags": [
+        "long-posted"
+      ],
       "first_seen": "2026-07-17",
       "role": "field"
     },
@@ -9364,20 +9385,20 @@
       "role": "systems"
     },
     {
-      "id": "abf0c5b9a2666688",
-      "kind": "board",
-      "company": "Metropolitan Transportation Authority",
-      "title": "Unifier-Advanced Software Engineer",
-      "location": "New York City, New York",
-      "url": "https://www.adzuna.com/land/ad/5936496971?se=sMhKgYTj8RG2TJ-CQSJ9NQ&utm_medium=api&utm_source=55569923&v=71426BFC31F42817863F7D2C6512DA38C1CE82E4",
-      "posted_date": "2026-10-21T04:51:20Z",
-      "comp": "$140,828 - $166,223",
+      "id": "b68cfd13ae4eb198",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "Project Information & Innovation Manager",
+      "location": "Reston, Virginia, United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=300472&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-10-20T22:09:13.307+0000",
+      "comp": "Salary Range: $166,260 - $224,960 annually (salary range is based on market data;",
       "tier": 1,
       "status": "gone",
-      "gone_date": "2026-11-23",
+      "gone_date": "2026-12-03",
       "flags": [],
-      "first_seen": "2026-10-27",
-      "role": "systems"
+      "first_seen": "2026-10-26",
+      "role": "unclear"
     },
     {
       "id": "e03bc4ddb6070a8b",
