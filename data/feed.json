@@ -1,14 +1,15 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "new_window_days": 7,
   "warnings": [
-    "workday:JLL: fetch failing (7 runs)",
-    "workday:STV: fetch failing (6 runs)",
-    "workday:PwC: fetch failing (4 runs)",
-    "workday:Moss: fetch failing (19 runs)",
-    "workday:Duke Energy: fetch failing (19 runs)",
-    "workday:AT&T: fetch failing (11 runs)",
-    "workday:Booz Allen Hamilton: fetch failing (15 runs)"
+    "workday:JLL: fetch failing (8 runs)",
+    "workday:STV: fetch failing (7 runs)",
+    "workday:NVIDIA: fetch failing (3 runs)",
+    "workday:PwC: fetch failing (5 runs)",
+    "workday:Johnson & Johnson: fetch failing (3 runs)",
+    "workday:Moss: fetch failing (20 runs)",
+    "workday:Duke Energy: fetch failing (20 runs)",
+    "workday:AT&T: fetch failing (12 runs)"
   ],
   "roster": [
     {
@@ -3397,23 +3398,6 @@
       "has_desc": true
     },
     {
-      "id": "567408d36e24d283",
-      "kind": "direct",
-      "company": "Deloitte",
-      "title": "US E-Consulting Services – Manager – S&T/Strategy/I&RE – Capital Projects (Project Delivery) – FY27 – 354009 – OK",
-      "location": null,
-      "url": "https://apply.deloitte.com/careers/JobDetail/Capital-Projects-Manager-Project-Delivery/354009",
-      "posted_date": "Fri, 29 May 2026 00:00:00 +0000",
-      "comp": "range is $134,500 to $265,100",
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-07-29",
-      "role": "unclear",
-      "has_desc": true
-    },
-    {
       "id": "827308f08705f2d8",
       "kind": "direct",
       "company": "Turner & Townsend",
@@ -3592,7 +3576,9 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [],
+      "flags": [
+        "long-posted"
+      ],
       "first_seen": "2026-09-04",
       "role": "field",
       "has_desc": true
@@ -4064,8 +4050,8 @@
       "company": "Bechtel",
       "title": "E&I Superintendent",
       "location": "Lake Charles, Louisiana, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=300323&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-10-13T22:11:25.308+0000",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=301049&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-11-13T15:12:01.589+0000",
       "comp": null,
       "tier": 1,
       "status": "active",
@@ -4520,6 +4506,23 @@
       "has_desc": true
     },
     {
+      "id": "b68cfd13ae4eb198",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "Project Information & Innovation Manager",
+      "location": "Reston, Virginia, United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=300472&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-10-20T22:09:13.307+0000",
+      "comp": "Salary Range: $166,260 - $224,960 annually (salary range is based on market data;",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [],
+      "first_seen": "2026-10-26",
+      "role": "unclear",
+      "has_desc": true
+    },
+    {
       "id": "70ccd6ca0b0c8841",
       "kind": "direct",
       "company": "Luster National",
@@ -4812,23 +4815,6 @@
       "has_desc": true
     },
     {
-      "id": "93fc11b9f8698f1f",
-      "kind": "direct",
-      "company": "Amazon",
-      "title": "Executive Assistant II, Ads AI Core Infra",
-      "location": "US, WA, Seattle",
-      "url": "https://www.amazon.jobs/en/jobs/10593200/executive-assistant-ii-ads-ai-core-infra",
-      "posted_date": "October 30, 2026",
-      "comp": null,
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-10-30",
-      "role": "unclear",
-      "has_desc": true
-    },
-    {
       "id": "2dea7306088c8743",
       "kind": "direct",
       "company": "Consertus",
@@ -4911,23 +4897,6 @@
       "flags": [],
       "first_seen": "2026-11-04",
       "role": "field",
-      "has_desc": true
-    },
-    {
-      "id": "ca32c4a71053d4c2",
-      "kind": "direct",
-      "company": "Bechtel",
-      "title": "EPC Automation Lead",
-      "location": "Arizona, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=300754&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-11-04T00:09:30.252+0000",
-      "comp": null,
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-11-04",
-      "role": "unclear",
       "has_desc": true
     },
     {
@@ -5169,6 +5138,23 @@
       "has_desc": true
     },
     {
+      "id": "90cb67385600d226",
+      "kind": "direct",
+      "company": "Deloitte",
+      "title": "US E-Consulting Services – Sr. Consultant – S&T/Strategy/I&RE – Capital Projects (Project Delivery) – 375807– OK",
+      "location": null,
+      "url": "https://apply.deloitte.com/careers/JobDetail/Capital-Projects-Senior-Consultant-Project-Delivery/375807",
+      "posted_date": "Tue, 17 Nov 2026 00:00:00 +0000",
+      "comp": "range is $131,000 to $218,300",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [],
+      "first_seen": "2026-11-18",
+      "role": "unclear",
+      "has_desc": true
+    },
+    {
       "id": "999549214d3a4267",
       "kind": "direct",
       "company": "Luster National",
@@ -5185,23 +5171,6 @@
       ],
       "first_seen": "2026-11-18",
       "role": "field",
-      "has_desc": true
-    },
-    {
-      "id": "48ad5ce0841e19fb",
-      "kind": "board",
-      "company": "Digital Links Inc",
-      "title": "Oracle Data Migration Consultant",
-      "location": "Ladysmith, Caroline County",
-      "url": "https://www.adzuna.com/details/5969734253?utm_medium=api&utm_source=55569923",
-      "posted_date": "2026-11-17T22:55:52Z",
-      "comp": null,
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-11-18",
-      "role": "unclear",
       "has_desc": true
     },
     {
@@ -5692,10 +5661,84 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
+      "flags": [],
+      "first_seen": "2026-12-03",
+      "role": "controls",
+      "has_desc": true
+    },
+    {
+      "id": "0db6cdd4c12b8f48",
+      "kind": "direct",
+      "company": "Eli Lilly",
+      "title": "Construction QA Engineer - Civil/Mechanical - GFD",
+      "location": "Indianapolis, Indiana, United States of America",
+      "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Indianapolis-IN/Construction-QA-Engineer---Civil-Mechanical---GFD_R-115243/apply",
+      "posted_date": "2026-12-04T18:24:38.288+0000",
+      "comp": "$130,500 - $211,200",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
       "flags": [
         "new"
       ],
-      "first_seen": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "role": "field",
+      "has_desc": true
+    },
+    {
+      "id": "6cb015ec01ef0ed2",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "Construction Automation Lead",
+      "location": "Arizona, United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=300754&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-11-04T00:09:30.252+0000",
+      "comp": null,
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-12-04",
+      "role": "unclear",
+      "has_desc": true
+    },
+    {
+      "id": "1391df809a39dab5",
+      "kind": "direct",
+      "company": "Turner & Townsend",
+      "title": "Project Controls Lead - Semiconductor",
+      "location": "Phoenix, Arizona, US",
+      "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000165309931-project-controls-lead-semiconductor?oga=true",
+      "posted_date": "2026-12-04T18:38:31.123Z",
+      "comp": null,
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-12-04",
+      "role": "controls",
+      "has_desc": true
+    },
+    {
+      "id": "af276ef4e1491d94",
+      "kind": "direct",
+      "company": "Turner & Townsend",
+      "title": "Project Controls Lead - Semiconductor",
+      "location": "Chandler, Arizona, US",
+      "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000165310379-project-controls-lead-semiconductor?oga=true",
+      "posted_date": "2026-12-04T18:36:48.893Z",
+      "comp": null,
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-12-04",
       "role": "controls",
       "has_desc": true
     },
@@ -6321,6 +6364,22 @@
       "gone_date": "2026-08-12",
       "flags": [],
       "first_seen": "2026-07-28",
+      "role": "unclear"
+    },
+    {
+      "id": "567408d36e24d283",
+      "kind": "direct",
+      "company": "Deloitte",
+      "title": "US E-Consulting Services – Manager – S&T/Strategy/I&RE – Capital Projects (Project Delivery) – FY27 – 354009 – OK",
+      "location": null,
+      "url": "https://apply.deloitte.com/careers/JobDetail/Capital-Projects-Manager-Project-Delivery/354009",
+      "posted_date": "Fri, 29 May 2026 00:00:00 +0000",
+      "comp": "range is $134,500 to $265,100",
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-04",
+      "flags": [],
+      "first_seen": "2026-07-29",
       "role": "unclear"
     },
     {
@@ -9385,22 +9444,6 @@
       "role": "systems"
     },
     {
-      "id": "b68cfd13ae4eb198",
-      "kind": "direct",
-      "company": "Bechtel",
-      "title": "Project Information & Innovation Manager",
-      "location": "Reston, Virginia, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=300472&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-10-20T22:09:13.307+0000",
-      "comp": "Salary Range: $166,260 - $224,960 annually (salary range is based on market data;",
-      "tier": 1,
-      "status": "gone",
-      "gone_date": "2026-12-03",
-      "flags": [],
-      "first_seen": "2026-10-26",
-      "role": "unclear"
-    },
-    {
       "id": "e03bc4ddb6070a8b",
       "kind": "direct",
       "company": "AtkinsRéalis",
@@ -9451,6 +9494,22 @@
       ],
       "first_seen": "2026-10-29",
       "role": "systems"
+    },
+    {
+      "id": "93fc11b9f8698f1f",
+      "kind": "direct",
+      "company": "Amazon",
+      "title": "Executive Assistant II, Ads AI Core Infra",
+      "location": "US, WA, Seattle",
+      "url": "https://www.amazon.jobs/en/jobs/10593200/executive-assistant-ii-ads-ai-core-infra",
+      "posted_date": "October 30, 2026",
+      "comp": null,
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-04",
+      "flags": [],
+      "first_seen": "2026-10-30",
+      "role": "unclear"
     },
     {
       "id": "be831859571ef67a",
@@ -9709,22 +9768,6 @@
       "role": "systems"
     },
     {
-      "id": "90cb67385600d226",
-      "kind": "direct",
-      "company": "Deloitte",
-      "title": "US E-Consulting Services – Sr. Consultant – S&T/Strategy/I&RE – Capital Projects (Project Delivery) – 375807– OK",
-      "location": null,
-      "url": "https://apply.deloitte.com/careers/JobDetail/Capital-Projects-Senior-Consultant-Project-Delivery/375807",
-      "posted_date": "Tue, 17 Nov 2026 00:00:00 +0000",
-      "comp": "range is $131,000 to $218,300",
-      "tier": 1,
-      "status": "gone",
-      "gone_date": "2026-11-25",
-      "flags": [],
-      "first_seen": "2026-11-18",
-      "role": "unclear"
-    },
-    {
       "id": "d48626939bb8e75c",
       "kind": "direct",
       "company": "Deloitte",
@@ -9736,6 +9779,22 @@
       "tier": 1,
       "status": "gone",
       "gone_date": "2026-12-02",
+      "flags": [],
+      "first_seen": "2026-11-18",
+      "role": "unclear"
+    },
+    {
+      "id": "48ad5ce0841e19fb",
+      "kind": "board",
+      "company": "Digital Links Inc",
+      "title": "Oracle Data Migration Consultant",
+      "location": "Ladysmith, Caroline County",
+      "url": "https://www.adzuna.com/details/5969734253?utm_medium=api&utm_source=55569923",
+      "posted_date": "2026-11-17T22:55:52Z",
+      "comp": null,
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-04",
       "flags": [],
       "first_seen": "2026-11-18",
       "role": "unclear"
