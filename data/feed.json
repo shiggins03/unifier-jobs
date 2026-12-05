@@ -1,15 +1,13 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "new_window_days": 7,
   "warnings": [
-    "workday:JLL: fetch failing (8 runs)",
-    "workday:STV: fetch failing (7 runs)",
-    "workday:NVIDIA: fetch failing (3 runs)",
-    "workday:PwC: fetch failing (5 runs)",
-    "workday:Johnson & Johnson: fetch failing (3 runs)",
-    "workday:Moss: fetch failing (20 runs)",
-    "workday:Duke Energy: fetch failing (20 runs)",
-    "workday:AT&T: fetch failing (12 runs)"
+    "workday:Accenture: fetch failing (3 runs)",
+    "workday:STV: fetch failing (8 runs)",
+    "workday:Johnson & Johnson: fetch failing (4 runs)",
+    "workday:Moss: fetch failing (21 runs)",
+    "workday:Cleveland Clinic: fetch failing (3 runs)",
+    "workday:AtkinsRéalis: fetch failing (3 runs)"
   ],
   "roster": [
     {
@@ -3267,6 +3265,41 @@
       "note": "roster company not yet fingerprinted — verify ATS endpoint",
       "source": "adzuna",
       "first_seen": "2026-12-03"
+    },
+    {
+      "company": "Estuate Inc.",
+      "url": "https://www.adzuna.com/details/5989980767?utm_medium=api&utm_source=55569923",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-05"
+    },
+    {
+      "company": "TechTu Business Solutions Inc",
+      "url": "https://www.adzuna.com/details/5989970292?utm_medium=api&utm_source=55569923",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-05"
+    },
+    {
+      "company": "Estuate Inc.",
+      "url": "https://www.adzuna.com/details/5989971009?utm_medium=api&utm_source=55569923",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-05"
+    },
+    {
+      "company": "Exl Neo Technologies",
+      "url": "https://www.adzuna.com/details/5964787924?utm_medium=api&utm_source=55569923",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-05"
+    },
+    {
+      "company": "Metropolitan Transportation Authority",
+      "url": "https://www.adzuna.com/land/ad/5936496971?se=LqivGOHw8RGfdaIMp5WY0w&utm_medium=api&utm_source=55569923&v=71426BFC31F42817863F7D2C6512DA38C1CE82E4",
+      "note": "roster company not yet fingerprinted — verify ATS endpoint",
+      "source": "adzuna",
+      "first_seen": "2026-12-05"
     }
   ],
   "jobs": [
@@ -3838,6 +3871,23 @@
       "flags": [],
       "first_seen": "2026-09-25",
       "role": "field",
+      "has_desc": true
+    },
+    {
+      "id": "13e80f9fd832b65b",
+      "kind": "direct",
+      "company": "Turner & Townsend",
+      "title": "Senior Digital Consultant – Systems, Data & Analytics (Construction)",
+      "location": "Houston, Texas, US",
+      "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000165369849-senior-digital-consultant-systems-data-analytics-construction-?oga=true",
+      "posted_date": "2026-12-05T02:34:23.460Z",
+      "comp": null,
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [],
+      "first_seen": "2026-09-26",
+      "role": "systems",
       "has_desc": true
     },
     {
@@ -4718,7 +4768,7 @@
       "company": "Metropolitan Transportation Authority",
       "title": "Unifier-Advanced Software Engineer",
       "location": "New York City, New York",
-      "url": "https://www.adzuna.com/land/ad/5936496971?se=HH7btxzv8RGqGOioAjgbcA&utm_medium=api&utm_source=55569923&v=71426BFC31F42817863F7D2C6512DA38C1CE82E4",
+      "url": "https://www.adzuna.com/land/ad/5936496971?se=LqivGOHw8RGfdaIMp5WY0w&utm_medium=api&utm_source=55569923&v=71426BFC31F42817863F7D2C6512DA38C1CE82E4",
       "posted_date": "2026-10-21T04:51:20Z",
       "comp": "$140,828 - $166,223",
       "tier": 1,
@@ -4744,23 +4794,6 @@
       "flags": [],
       "first_seen": "2026-10-28",
       "role": "systems",
-      "has_desc": true
-    },
-    {
-      "id": "8b1efa0f86773e98",
-      "kind": "direct",
-      "company": "Bechtel",
-      "title": "Field Welding Engineer",
-      "location": "Port Arthur, Texas, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=300718&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-10-27T18:10:17.593+0000",
-      "comp": null,
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-10-28",
-      "role": "field",
       "has_desc": true
     },
     {
@@ -4866,23 +4899,6 @@
       "has_desc": true
     },
     {
-      "id": "a122e860920965e7",
-      "kind": "direct",
-      "company": "Bechtel",
-      "title": "Transport Engineer",
-      "location": "Sugar Land, Texas, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=300751&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-11-02T22:06:08.350+0000",
-      "comp": null,
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-11-04",
-      "role": "unclear",
-      "has_desc": true
-    },
-    {
       "id": "13004ad2c93d8112",
       "kind": "direct",
       "company": "Bechtel",
@@ -4905,8 +4921,8 @@
       "company": "TechTu Business Solutions Inc",
       "title": "Solutions Architect  Technical PM - Oracle Primavera Unifier",
       "location": "Pleasanton, Alameda County",
-      "url": "https://www.adzuna.com/land/ad/5954900076?se=Eg27sV3r8RG9S4jfcVf4Cw&utm_medium=api&utm_source=55569923&v=201F7F0201775EA55EE1611CFF35C3C6CE3BE4A8",
-      "posted_date": "2026-11-05T20:05:58Z",
+      "url": "https://www.adzuna.com/details/5989970292?utm_medium=api&utm_source=55569923",
+      "posted_date": "2026-12-04T15:15:10Z",
       "comp": null,
       "tier": 1,
       "status": "active",
@@ -5058,7 +5074,7 @@
       "company": "Exl Neo Technologies",
       "title": "Oracle Unifier SME",
       "location": "US",
-      "url": "https://www.adzuna.com/land/ad/5964787924?se=Eg27sV3r8RG9S4jfcVf4Cw&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
+      "url": "https://www.adzuna.com/details/5964787924?utm_medium=api&utm_source=55569923",
       "posted_date": "2026-11-13T12:04:18Z",
       "comp": null,
       "tier": 1,
@@ -5067,23 +5083,6 @@
       "flags": [],
       "first_seen": "2026-11-13",
       "role": "systems",
-      "has_desc": true
-    },
-    {
-      "id": "c8276e0c88590ca9",
-      "kind": "direct",
-      "company": "Eli Lilly",
-      "title": "Principal Engineer, Project Information Management & Document Control",
-      "location": "Indianapolis, Indiana, United States of America",
-      "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Indianapolis-IN/Principal-Engineer--Project-Information-Management---Document-Control_R-115435/apply",
-      "posted_date": "2026-11-16T20:27:00.634+0000",
-      "comp": "$67,500 - $173,800",
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-11-16",
-      "role": "controls",
       "has_desc": true
     },
     {
@@ -5101,23 +5100,6 @@
       "flags": [],
       "first_seen": "2026-11-16",
       "role": "controls",
-      "has_desc": true
-    },
-    {
-      "id": "b7cf148e683c1770",
-      "kind": "direct",
-      "company": "Bechtel",
-      "title": "Instrument Specialist",
-      "location": "Brownsville, Texas, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=301212&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-11-16T16:13:38.669+0000",
-      "comp": null,
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-11-17",
-      "role": "unclear",
       "has_desc": true
     },
     {
@@ -5170,23 +5152,6 @@
         "reposted"
       ],
       "first_seen": "2026-11-18",
-      "role": "field",
-      "has_desc": true
-    },
-    {
-      "id": "7ad6d770f72e527c",
-      "kind": "direct",
-      "company": "Bechtel",
-      "title": "Superintendent- Siteworks/Civil",
-      "location": "Portland, Texas, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=301372&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-11-18T16:03:36.521+0000",
-      "comp": null,
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-11-19",
       "role": "field",
       "has_desc": true
     },
@@ -5265,7 +5230,7 @@
       "title": "Technical Manager",
       "location": "US-FL-Remote",
       "url": "https://consertus.wd501.myworkdayjobs.com/en-US/consertuscareers/job/US-FL-Remote/Technical-Manager_JR1743",
-      "posted_date": "Posted 14 Days Ago",
+      "posted_date": "Posted 16 Days Ago",
       "comp": null,
       "tier": 1,
       "status": "active",
@@ -5409,23 +5374,6 @@
       "flags": [],
       "first_seen": "2026-11-24",
       "role": "systems",
-      "has_desc": true
-    },
-    {
-      "id": "29f333620069c5f7",
-      "kind": "direct",
-      "company": "Oracle",
-      "title": "Senior Customer Success Manager",
-      "location": "United States",
-      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/351159",
-      "posted_date": "2026-11-23",
-      "comp": null,
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-11-24",
-      "role": "unclear",
       "has_desc": true
     },
     {
@@ -5639,7 +5587,7 @@
       "title": "Change Manager",
       "location": "US-NY-Brooklyn",
       "url": "https://consertus.wd501.myworkdayjobs.com/en-US/consertuscareers/job/US-NY-Brooklyn/Change-Manager_JR1751",
-      "posted_date": "Posted 2 Days Ago",
+      "posted_date": "Posted 4 Days Ago",
       "comp": "Compensation Range: $160,000 - $190,000 annually, based on experience and qualifications",
       "tier": 1,
       "status": "active",
@@ -5678,9 +5626,7 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "first_seen": "2026-12-04",
       "role": "field",
       "has_desc": true
@@ -5697,9 +5643,7 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "first_seen": "2026-12-04",
       "role": "unclear",
       "has_desc": true
@@ -5716,9 +5660,7 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "first_seen": "2026-12-04",
       "role": "controls",
       "has_desc": true
@@ -5735,11 +5677,123 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
+      "flags": [],
+      "first_seen": "2026-12-04",
+      "role": "controls",
+      "has_desc": true
+    },
+    {
+      "id": "ce56aa3d82572867",
+      "kind": "direct",
+      "company": "Turner & Townsend",
+      "title": "Senior Digital Consultant – Systems, Data & Analytics (Construction)",
+      "location": "San Francisco, California, US",
+      "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000165369769-senior-digital-consultant-systems-data-analytics-construction-?oga=true",
+      "posted_date": "2026-12-05T02:33:58.421Z",
+      "comp": null,
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
       "flags": [
         "new"
       ],
-      "first_seen": "2026-12-04",
-      "role": "controls",
+      "first_seen": "2026-12-05",
+      "role": "systems",
+      "has_desc": true
+    },
+    {
+      "id": "a651a11a32791b07",
+      "kind": "direct",
+      "company": "Turner & Townsend",
+      "title": "Senior Digital Consultant – Systems, Data & Analytics (Construction)",
+      "location": "Austin, Texas, US",
+      "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000165369729-senior-digital-consultant-systems-data-analytics-construction-?oga=true",
+      "posted_date": "2026-12-05T02:33:35.740Z",
+      "comp": null,
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-12-05",
+      "role": "systems",
+      "has_desc": true
+    },
+    {
+      "id": "0f5be6bc2266279b",
+      "kind": "direct",
+      "company": "Turner & Townsend",
+      "title": "Senior Digital Consultant – Systems, Data & Analytics (Construction)",
+      "location": "Clinton, New Jersey, US",
+      "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000165369569-senior-digital-consultant-systems-data-analytics-construction-?oga=true",
+      "posted_date": "2026-12-05T02:29:11.631Z",
+      "comp": null,
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-12-05",
+      "role": "systems",
+      "has_desc": true
+    },
+    {
+      "id": "77de333997e01716",
+      "kind": "direct",
+      "company": "Turner & Townsend",
+      "title": "Digital Lead, Infrastructure USA",
+      "location": "New York, New York, US",
+      "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000165369409-digital-lead-infrastructure-usa?oga=true",
+      "posted_date": "2026-12-05T02:27:25.225Z",
+      "comp": null,
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-12-05",
+      "role": "unclear",
+      "has_desc": true
+    },
+    {
+      "id": "f7664d4c0baefed5",
+      "kind": "board",
+      "company": "Estuate Inc.",
+      "title": "Oracle Primavera Unifier- Techno Functional Consultant",
+      "location": "Highland Park, Dallas",
+      "url": "https://www.adzuna.com/details/5989980767?utm_medium=api&utm_source=55569923",
+      "posted_date": "2026-12-04T15:19:02Z",
+      "comp": null,
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-12-05",
+      "role": "systems",
+      "has_desc": true
+    },
+    {
+      "id": "35ca92f341de2580",
+      "kind": "board",
+      "company": "Estuate Inc.",
+      "title": "Senior Oracle Cloud Lead - Primavera",
+      "location": "Highland Park, Dallas",
+      "url": "https://www.adzuna.com/details/5989971009?utm_medium=api&utm_source=55569923",
+      "posted_date": "2026-12-04T15:15:26Z",
+      "comp": null,
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-12-05",
+      "role": "systems",
       "has_desc": true
     },
     {
@@ -8337,22 +8391,6 @@
       "role": "unclear"
     },
     {
-      "id": "13e80f9fd832b65b",
-      "kind": "direct",
-      "company": "Turner & Townsend",
-      "title": "Senior Digital Consultant – Systems, Data & Analytics (Construction)",
-      "location": "Houston, Texas, US",
-      "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000151934359-senior-digital-consultant-systems-data-analytics-construction-?oga=true",
-      "posted_date": "2026-09-25T20:26:44.496Z",
-      "comp": null,
-      "tier": 1,
-      "status": "gone",
-      "gone_date": "2026-10-02",
-      "flags": [],
-      "first_seen": "2026-09-26",
-      "role": "systems"
-    },
-    {
       "id": "29271c559a4d016e",
       "kind": "board",
       "company": "AtkinsRéalis",
@@ -9444,6 +9482,22 @@
       "role": "systems"
     },
     {
+      "id": "8b1efa0f86773e98",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "Field Welding Engineer",
+      "location": "Port Arthur, Texas, United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=300718&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-10-27T18:10:17.593+0000",
+      "comp": null,
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-05",
+      "flags": [],
+      "first_seen": "2026-10-28",
+      "role": "field"
+    },
+    {
       "id": "e03bc4ddb6070a8b",
       "kind": "direct",
       "company": "AtkinsRéalis",
@@ -9587,6 +9641,22 @@
       "tier": 1,
       "status": "gone",
       "gone_date": "2026-11-13",
+      "flags": [],
+      "first_seen": "2026-11-04",
+      "role": "unclear"
+    },
+    {
+      "id": "a122e860920965e7",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "Transport Engineer",
+      "location": "Sugar Land, Texas, United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=300751&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-11-02T22:06:08.350+0000",
+      "comp": null,
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-05",
       "flags": [],
       "first_seen": "2026-11-04",
       "role": "unclear"
@@ -9768,6 +9838,38 @@
       "role": "systems"
     },
     {
+      "id": "c8276e0c88590ca9",
+      "kind": "direct",
+      "company": "Eli Lilly",
+      "title": "Principal Engineer, Project Information Management & Document Control",
+      "location": "Indianapolis, Indiana, United States of America",
+      "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Indianapolis-IN/Principal-Engineer--Project-Information-Management---Document-Control_R-115435/apply",
+      "posted_date": "2026-11-16T20:27:00.634+0000",
+      "comp": "$67,500 - $173,800",
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-05",
+      "flags": [],
+      "first_seen": "2026-11-16",
+      "role": "controls"
+    },
+    {
+      "id": "b7cf148e683c1770",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "Instrument Specialist",
+      "location": "Brownsville, Texas, United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=301212&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-11-16T16:13:38.669+0000",
+      "comp": null,
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-05",
+      "flags": [],
+      "first_seen": "2026-11-17",
+      "role": "unclear"
+    },
+    {
       "id": "d48626939bb8e75c",
       "kind": "direct",
       "company": "Deloitte",
@@ -9797,6 +9899,38 @@
       "gone_date": "2026-12-04",
       "flags": [],
       "first_seen": "2026-11-18",
+      "role": "unclear"
+    },
+    {
+      "id": "7ad6d770f72e527c",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "Superintendent- Siteworks/Civil",
+      "location": "Portland, Texas, United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=301372&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-11-18T16:03:36.521+0000",
+      "comp": null,
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-05",
+      "flags": [],
+      "first_seen": "2026-11-19",
+      "role": "field"
+    },
+    {
+      "id": "29f333620069c5f7",
+      "kind": "direct",
+      "company": "Oracle",
+      "title": "Senior Customer Success Manager",
+      "location": "United States",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/351159",
+      "posted_date": "2026-11-23",
+      "comp": null,
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-05",
+      "flags": [],
+      "first_seen": "2026-11-24",
       "role": "unclear"
     }
   ]

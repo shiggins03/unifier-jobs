@@ -2888,5 +2888,40 @@
     "note": "roster company not yet fingerprinted — verify ATS endpoint",
     "source": "adzuna",
     "first_seen": "2026-12-03"
+  },
+  {
+    "company": "Estuate Inc.",
+    "url": "https://www.adzuna.com/details/5989980767?utm_medium=api&utm_source=55569923",
+    "note": "unknown employer — find direct posting, propose tier",
+    "source": "adzuna",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "TechTu Business Solutions Inc",
+    "url": "https://www.adzuna.com/details/5989970292?utm_medium=api&utm_source=55569923",
+    "note": "unknown employer — find direct posting, propose tier",
+    "source": "adzuna",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Estuate Inc.",
+    "url": "https://www.adzuna.com/details/5989971009?utm_medium=api&utm_source=55569923",
+    "note": "unknown employer — find direct posting, propose tier",
+    "source": "adzuna",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Exl Neo Technologies",
+    "url": "https://www.adzuna.com/details/5964787924?utm_medium=api&utm_source=55569923",
+    "note": "unknown employer — find direct posting, propose tier",
+    "source": "adzuna",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Metropolitan Transportation Authority",
+    "url": "https://www.adzuna.com/land/ad/5936496971?se=LqivGOHw8RGfdaIMp5WY0w&utm_medium=api&utm_source=55569923&v=71426BFC31F42817863F7D2C6512DA38C1CE82E4",
+    "note": "roster company not yet fingerprinted — verify ATS endpoint",
+    "source": "adzuna",
+    "first_seen": "2026-12-05"
   }
 ]
