@@ -1,9 +1,6 @@
-Turner & Townsend is a global professional services company with over 22,000 people in more than 60 countries.
-Working with our clients across real estate, infrastructure, energy and natural resources, we transform together delivering outcomes that improve people’s lives. Working in partnership makes it possible to deliver the world’s most impactful projects and programmes as we turn challenge into opportunity and complexity into success.
-
-Our capabilities include programme, project, cost, asset and commercial management, controls and performance, procurement and supply chain, net zero and digital solutions.
-We are majority-owned by CBRE Group, Inc., the world’s largest commercial real estate services and investment firm, with our partners holding a significant minority interest. Turner & Townsend and CBRE work together to provide clients with the premier programme, project and cost management offering in markets around the world.
- 
+Turner & Townsend is a global professional services organisation that provides consultancy, delivery, operations and programme management services to Life Sciences, Pharma, Industrial, Manufacturing, Distribution & Logistics sectors globally who are building or renewing their facilities.  
+To deliver consistently excellent advice to our clients, we mobilise expert, flexible and entrepreneurial people who are at the very top of their profession and are inspired to deliver to make the difference. We provide world-class learning and development and knowledge management to everyone across the business, at every stage of their career.
+At Turner & Townsend we’re passionate about making the difference. That means delivering better outcomes for our clients, helping our people to realise their potential, and doing our part to create a prosperous society.  Every day we help our major global clients deliver ambitious and highly technical projects, in over 112 offices worldwide.
 
 We are seeking a strong 
 Senior Digital Consultant
@@ -13,6 +10,6 @@ The role is client-facing, consultative, and delivery-oriented, with opportuniti
  
 Key Responsibilities
 Lead the development, validation, and translation of business and system requirements into practical digital solutions
-Lead the configuration, implementation, and optimization of a PMIS systems for a large PMO focusing on cost, risk, schedule
+Lead the configuration, implementation, and optimization of a PMIS systems for a large P
 
 [Truncated for this view — full text at the posting link]

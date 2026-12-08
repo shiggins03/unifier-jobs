@@ -2923,5 +2923,19 @@
     "note": "roster company not yet fingerprinted — verify ATS endpoint",
     "source": "adzuna",
     "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Meta",
+    "url": "https://www.metacareers.com/profile/job_details/3110395009313927/",
+    "note": "employer's own search matched 'unifier' but posting text unavailable — verify: Machine Learning Engineer (Technical Leadership), Central Growth",
+    "source": "meta_graphql:Meta",
+    "first_seen": "2026-12-08"
+  },
+  {
+    "company": "Meta",
+    "url": "https://www.metacareers.com/profile/job_details/1694208765584484/",
+    "note": "employer's own search matched 'unifier' but posting text unavailable — verify: Infrastructure Data Center Security Engineer",
+    "source": "meta_graphql:Meta",
+    "first_seen": "2026-12-08"
   }
 ]
