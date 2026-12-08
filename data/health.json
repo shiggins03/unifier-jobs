@@ -29,7 +29,7 @@
       0,
       0
     ],
-    "fail_streak": 2,
+    "fail_streak": 0,
     "last_run": "2026-12-08",
     "inventory": 2000
   },
@@ -41,7 +41,7 @@
       0,
       0
     ],
-    "fail_streak": 0,
+    "fail_streak": 1,
     "last_run": "2026-12-08",
     "inventory": 2000
   },
@@ -145,15 +145,9 @@
     "last_run": "2026-07-17"
   },
   "_warnings": [
-    "workday:Mass General Brigham: fetch failing (4 runs)",
-    "workday:STV: fetch failing (10 runs)",
-    "workday:Micron: fetch failing (4 runs)",
-    "workday:Pfizer: fetch failing (3 runs)",
-    "workday:Johnson & Johnson: fetch failing (6 runs)",
-    "workday:Moss: fetch failing (23 runs)",
-    "workday:Cleveland Clinic: fetch failing (5 runs)",
-    "workday:Booz Allen Hamilton: fetch failing (3 runs)",
-    "workday:AtkinsRéalis: fetch failing (5 runs)"
+    "workday:PwC: fetch failing (3 runs)",
+    "workday:Booz Allen Hamilton: fetch failing (4 runs)",
+    "workday:AtkinsRéalis: fetch failing (6 runs)"
   ],
   "workday:Consertus": {
     "counts": [
@@ -165,7 +159,7 @@
     ],
     "fail_streak": 0,
     "last_run": "2026-12-08",
-    "inventory": 61
+    "inventory": 59
   },
   "greenhouse:Luster National": {
     "counts": [
@@ -173,11 +167,11 @@
       52,
       52,
       52,
-      52
+      51
     ],
     "fail_streak": 0,
     "last_run": "2026-12-08",
-    "inventory": 109
+    "inventory": 108
   },
   "meta_graphql:Meta": {
     "counts": [
@@ -193,7 +187,7 @@
   },
   "oracle_orc:Oracle": {
     "counts": [
-      4,
+      3,
       3,
       3,
       3,
@@ -201,12 +195,12 @@
     ],
     "fail_streak": 0,
     "last_run": "2026-12-08",
-    "inventory": 3068
+    "inventory": 3030
   },
   "avature_feed:Deloitte": {
     "counts": [
-      1,
       2,
+      1,
       1,
       1,
       1
@@ -216,26 +210,26 @@
   },
   "phenom:Bechtel": {
     "counts": [
-      36,
       33,
       32,
       32,
+      33,
       33
     ],
     "fail_streak": 0,
-    "inventory": 1248,
+    "inventory": 1226,
     "last_run": "2026-12-08"
   },
   "smartrecruiters:Turner & Townsend": {
     "counts": [
-      4,
       6,
       11,
       11,
+      9,
       9
     ],
     "fail_streak": 0,
-    "inventory": 3679,
+    "inventory": 3637,
     "last_run": "2026-12-08"
   },
   "workday:Mass General Brigham": {
@@ -246,7 +240,7 @@
       0,
       0
     ],
-    "fail_streak": 4,
+    "fail_streak": 0,
     "inventory": 2000,
     "last_run": "2026-12-08"
   },
@@ -267,10 +261,10 @@
       7,
       7,
       7,
-      7
+      9
     ],
-    "fail_streak": 10,
-    "inventory": 371,
+    "fail_streak": 0,
+    "inventory": 380,
     "last_run": "2026-12-08"
   },
   "oracle_orc:Hill International": {
@@ -282,7 +276,7 @@
       0
     ],
     "fail_streak": 0,
-    "inventory": 264,
+    "inventory": 269,
     "last_run": "2026-12-08"
   },
   "successfactors:Amtrak": {
@@ -329,8 +323,8 @@
       1,
       1
     ],
-    "fail_streak": 4,
-    "inventory": 2880,
+    "fail_streak": 0,
+    "inventory": 2951,
     "last_run": "2026-12-08"
   },
   "workday:Intel": {
@@ -342,7 +336,7 @@
       0
     ],
     "fail_streak": 0,
-    "inventory": 934,
+    "inventory": 918,
     "last_run": "2026-12-08"
   },
   "workday:Pfizer": {
@@ -353,8 +347,8 @@
       0,
       0
     ],
-    "fail_streak": 3,
-    "inventory": 662,
+    "fail_streak": 0,
+    "inventory": 609,
     "last_run": "2026-12-08"
   },
   "workday:PwC": {
@@ -365,7 +359,7 @@
       0,
       0
     ],
-    "fail_streak": 2,
+    "fail_streak": 3,
     "inventory": 3712,
     "last_run": "2026-12-08"
   },
@@ -378,7 +372,7 @@
       16
     ],
     "fail_streak": 0,
-    "inventory": 724,
+    "inventory": 726,
     "last_run": "2026-12-08"
   },
   "workday:Johnson & Johnson": {
@@ -389,8 +383,8 @@
       0,
       0
     ],
-    "fail_streak": 6,
-    "inventory": 1907,
+    "fail_streak": 0,
+    "inventory": 1541,
     "last_run": "2026-12-08"
   },
   "seed:MTA": {
@@ -411,11 +405,11 @@
   },
   "adzuna": {
     "counts": [
-      8,
       7,
       12,
       11,
-      11
+      11,
+      10
     ],
     "fail_streak": 0,
     "last_run": "2026-12-08"
@@ -429,7 +423,7 @@
       0
     ],
     "fail_streak": 0,
-    "inventory": 93,
+    "inventory": 94,
     "last_run": "2026-12-08"
   },
   "workday:Moss": {
@@ -440,8 +434,8 @@
       0,
       0
     ],
-    "fail_streak": 23,
-    "inventory": 109,
+    "fail_streak": 0,
+    "inventory": 124,
     "last_run": "2026-12-08"
   },
   "hrmdirect:Project Partners": {
@@ -464,8 +458,8 @@
       0,
       0
     ],
-    "fail_streak": 2,
-    "inventory": 67,
+    "fail_streak": 0,
+    "inventory": 69,
     "last_run": "2026-12-08"
   },
   "oracle_orc:Con Edison": {
@@ -477,7 +471,7 @@
       0
     ],
     "fail_streak": 0,
-    "inventory": 67,
+    "inventory": 65,
     "last_run": "2026-12-08"
   },
   "jobvite:EPMA": {
@@ -513,7 +507,7 @@
       0
     ],
     "fail_streak": 0,
-    "inventory": 258,
+    "inventory": 273,
     "last_run": "2026-12-08"
   },
   "workday:AT&T": {
@@ -524,8 +518,8 @@
       0,
       0
     ],
-    "fail_streak": 2,
-    "inventory": 1109,
+    "fail_streak": 0,
+    "inventory": 1148,
     "last_run": "2026-12-08"
   },
   "workday:Cleveland Clinic": {
@@ -536,8 +530,8 @@
       0,
       0
     ],
-    "fail_streak": 5,
-    "inventory": 2339,
+    "fail_streak": 0,
+    "inventory": 2327,
     "last_run": "2026-12-08"
   },
   "workday:Booz Allen Hamilton": {
@@ -548,7 +542,7 @@
       0,
       0
     ],
-    "fail_streak": 3,
+    "fail_streak": 4,
     "inventory": 2000,
     "last_run": "2026-12-08"
   },
@@ -560,7 +554,7 @@
       1,
       1
     ],
-    "fail_streak": 5,
+    "fail_streak": 6,
     "inventory": 2000,
     "last_run": "2026-12-08"
   },
@@ -573,7 +567,7 @@
       0
     ],
     "fail_streak": 0,
-    "inventory": 40,
+    "inventory": 38,
     "last_run": "2026-12-08"
   },
   "clearcompany:Project Partners": {
