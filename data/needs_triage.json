@@ -2993,5 +2993,40 @@
     "note": "roster company not yet fingerprinted — verify ATS endpoint",
     "source": "adzuna",
     "first_seen": "2026-12-10"
+  },
+  {
+    "company": "Estuate Inc.",
+    "url": "https://www.adzuna.com/land/ad/5989980767?se=iFe7mBr18RG54YGDmfflhw&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
+    "note": "unknown employer — find direct posting, propose tier",
+    "source": "adzuna",
+    "first_seen": "2026-12-11"
+  },
+  {
+    "company": "TechTu Business Solutions Inc",
+    "url": "https://www.adzuna.com/land/ad/5989970292?se=iFe7mBr18RG54YGDmfflhw&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
+    "note": "unknown employer — find direct posting, propose tier",
+    "source": "adzuna",
+    "first_seen": "2026-12-11"
+  },
+  {
+    "company": "Exl Neo Technologies",
+    "url": "https://www.adzuna.com/land/ad/5964787924?se=iFe7mBr18RG54YGDmfflhw&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
+    "note": "unknown employer — find direct posting, propose tier",
+    "source": "adzuna",
+    "first_seen": "2026-12-11"
+  },
+  {
+    "company": "Leidos",
+    "url": "https://www.adzuna.com/land/ad/5997859859?se=iFe7mBr18RG54YGDmfflhw&utm_medium=api&utm_source=55569923&v=64130AC8C29D09A49313189F595FC7CCBADD921F",
+    "note": "unknown employer — find direct posting, propose tier",
+    "source": "adzuna",
+    "first_seen": "2026-12-11"
+  },
+  {
+    "company": "Veracity Ventures Inc.",
+    "url": "https://www.adzuna.com/land/ad/5971110321?se=uEl1mRr18RGJr9ha3Bi2yQ&utm_medium=api&utm_source=55569923&v=1F4B125679E8D1CC5D56C8673F6FC68225B8DB7C",
+    "note": "unknown employer — find direct posting, propose tier",
+    "source": "adzuna",
+    "first_seen": "2026-12-11"
   }
 ]
