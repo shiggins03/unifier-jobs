@@ -1,9 +1,16 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "new_window_days": 7,
   "warnings": [
-    "workday:Booz Allen Hamilton: fetch failing (6 runs)",
-    "workday:AtkinsRéalis: fetch failing (8 runs)"
+    "workday:JLL: fetch failing (3 runs)",
+    "workday:STV: fetch failing (3 runs)",
+    "workday:Micron: fetch failing (3 runs)",
+    "workday:Intel: fetch failing (3 runs)",
+    "workday:Moss: fetch failing (3 runs)",
+    "workday:Duke Energy: fetch failing (3 runs)",
+    "workday:AT&T: fetch failing (3 runs)",
+    "workday:Booz Allen Hamilton: fetch failing (7 runs)",
+    "workday:AtkinsRéalis: fetch failing (9 runs)"
   ],
   "roster": [
     {
@@ -3401,6 +3408,34 @@
       "note": "unknown employer — find direct posting, propose tier",
       "source": "adzuna",
       "first_seen": "2026-12-11"
+    },
+    {
+      "company": "Estuate Inc.",
+      "url": "https://www.adzuna.com/land/ad/5989980767?se=moMwNuL18RGPKppJmVJQ5g&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "company": "TechTu Business Solutions Inc",
+      "url": "https://www.adzuna.com/land/ad/5989970292?se=moMwNuL18RGPKppJmVJQ5g&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "company": "Exl Neo Technologies",
+      "url": "https://www.adzuna.com/land/ad/5964787924?se=moMwNuL18RGPKppJmVJQ5g&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "company": "Leidos",
+      "url": "https://www.adzuna.com/land/ad/5997859859?se=moMwNuL18RGPKppJmVJQ5g&utm_medium=api&utm_source=55569923&v=64130AC8C29D09A49313189F595FC7CCBADD921F",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-12"
     }
   ],
   "jobs": [
@@ -3634,7 +3669,9 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [],
+      "flags": [
+        "long-posted"
+      ],
       "first_seen": "2026-08-18",
       "role": "systems",
       "has_desc": true
@@ -5026,7 +5063,7 @@
       "company": "TechTu Business Solutions Inc",
       "title": "Solutions Architect  Technical PM - Oracle Primavera Unifier",
       "location": "Pleasanton, Alameda County",
-      "url": "https://www.adzuna.com/land/ad/5989970292?se=iFe7mBr18RG54YGDmfflhw&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
+      "url": "https://www.adzuna.com/land/ad/5989970292?se=moMwNuL18RGPKppJmVJQ5g&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
       "posted_date": "2026-12-04T15:15:10Z",
       "comp": null,
       "tier": 1,
@@ -5162,7 +5199,7 @@
       "company": "Exl Neo Technologies",
       "title": "Oracle Unifier SME",
       "location": "US",
-      "url": "https://www.adzuna.com/land/ad/5964787924?se=iFe7mBr18RG54YGDmfflhw&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
+      "url": "https://www.adzuna.com/land/ad/5964787924?se=moMwNuL18RGPKppJmVJQ5g&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
       "posted_date": "2026-11-13T12:04:18Z",
       "comp": null,
       "tier": 1,
@@ -5284,7 +5321,7 @@
       "title": "Technical Manager",
       "location": "US-FL-Remote",
       "url": "https://consertus.wd501.myworkdayjobs.com/en-US/consertuscareers/job/US-FL-Remote/Technical-Manager_JR1743",
-      "posted_date": "Posted 21 Days Ago",
+      "posted_date": "Posted 22 Days Ago",
       "comp": null,
       "tier": 1,
       "status": "active",
@@ -5363,23 +5400,6 @@
       "has_desc": true
     },
     {
-      "id": "82a02ad5dff61b3b",
-      "kind": "direct",
-      "company": "Bechtel",
-      "title": "Field Welding Engineer",
-      "location": "Chandler, Arizona, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=301511&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-11-23T14:51:27.339+0000",
-      "comp": null,
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-11-23",
-      "role": "field",
-      "has_desc": true
-    },
-    {
       "id": "afad79c62ee7df00",
       "kind": "direct",
       "company": "Bechtel",
@@ -5394,23 +5414,6 @@
       "flags": [],
       "first_seen": "2026-11-23",
       "role": "field",
-      "has_desc": true
-    },
-    {
-      "id": "dfe8ee7c6a92afd6",
-      "kind": "direct",
-      "company": "Meta",
-      "title": "Global Schedule & Technical Integration Manager, Data Centers",
-      "location": "Reston, VA; Menlo Park, CA",
-      "url": "https://www.metacareers.com/profile/job_details/4276370712655722/",
-      "posted_date": "2026-11-24T10:05:05-08:00",
-      "comp": null,
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-11-24",
-      "role": "systems",
       "has_desc": true
     },
     {
@@ -5533,23 +5536,6 @@
       "has_desc": true
     },
     {
-      "id": "95e0f72e1af1b2fc",
-      "kind": "direct",
-      "company": "Bechtel",
-      "title": "DSCS Specialist",
-      "location": "Millersport, Ohio, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=301682&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-11-30T20:47:31.473+0000",
-      "comp": null,
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-11-30",
-      "role": "unclear",
-      "has_desc": true
-    },
-    {
       "id": "8368ff986fb5c303",
       "kind": "direct",
       "company": "Bechtel",
@@ -5607,7 +5593,7 @@
       "title": "Change Manager",
       "location": "US-NY-Brooklyn",
       "url": "https://consertus.wd501.myworkdayjobs.com/en-US/consertuscareers/job/US-NY-Brooklyn/Change-Manager_JR1751",
-      "posted_date": "Posted 9 Days Ago",
+      "posted_date": "Posted 10 Days Ago",
       "comp": "Compensation Range: $160,000 - $190,000 annually, based on experience and qualifications",
       "tier": 1,
       "status": "active",
@@ -5759,7 +5745,7 @@
       "company": "Estuate Inc.",
       "title": "Oracle Primavera Unifier- Techno Functional Consultant",
       "location": "Highland Park, Dallas",
-      "url": "https://www.adzuna.com/land/ad/5989980767?se=iFe7mBr18RG54YGDmfflhw&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
+      "url": "https://www.adzuna.com/land/ad/5989980767?se=moMwNuL18RGPKppJmVJQ5g&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
       "posted_date": "2026-12-04T15:19:02Z",
       "comp": null,
       "tier": 1,
@@ -5884,9 +5870,7 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "first_seen": "2026-12-11",
       "role": "unclear",
       "has_desc": true
@@ -5903,9 +5887,7 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "first_seen": "2026-12-11",
       "role": "controls",
       "has_desc": true
@@ -5916,8 +5898,25 @@
       "company": "Leidos",
       "title": "P6/Unifier Project Scheduler",
       "location": "Glendale, Denver",
-      "url": "https://www.adzuna.com/land/ad/5997859859?se=iFe7mBr18RG54YGDmfflhw&utm_medium=api&utm_source=55569923&v=64130AC8C29D09A49313189F595FC7CCBADD921F",
+      "url": "https://www.adzuna.com/land/ad/5997859859?se=moMwNuL18RGPKppJmVJQ5g&utm_medium=api&utm_source=55569923&v=64130AC8C29D09A49313189F595FC7CCBADD921F",
       "posted_date": "2026-12-10T08:16:10Z",
+      "comp": null,
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [],
+      "first_seen": "2026-12-11",
+      "role": "unclear",
+      "has_desc": true
+    },
+    {
+      "id": "ef9ba4673c4886dc",
+      "kind": "direct",
+      "company": "Meta",
+      "title": "Global Schedule & Technical Integration Manager, Data Centers",
+      "location": "Bellevue, WA; Reston, VA; Menlo Park, CA",
+      "url": "https://www.metacareers.com/profile/job_details/4276370712655722/",
+      "posted_date": "2026-11-24T10:05:05-08:00",
       "comp": null,
       "tier": 1,
       "status": "active",
@@ -5925,8 +5924,8 @@
       "flags": [
         "new"
       ],
-      "first_seen": "2026-12-11",
-      "role": "unclear",
+      "first_seen": "2026-12-12",
+      "role": "systems",
       "has_desc": true
     },
     {
@@ -10099,6 +10098,22 @@
       "role": "unclear"
     },
     {
+      "id": "82a02ad5dff61b3b",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "Field Welding Engineer",
+      "location": "Chandler, Arizona, United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=301511&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-11-23T14:51:27.339+0000",
+      "comp": null,
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-12",
+      "flags": [],
+      "first_seen": "2026-11-23",
+      "role": "field"
+    },
+    {
       "id": "27c3e1c55a3a6527",
       "kind": "direct",
       "company": "Bechtel",
@@ -10128,6 +10143,22 @@
       "gone_date": "2026-12-05",
       "flags": [],
       "first_seen": "2026-11-24",
+      "role": "unclear"
+    },
+    {
+      "id": "95e0f72e1af1b2fc",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "DSCS Specialist",
+      "location": "Millersport, Ohio, United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=301682&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-11-30T20:47:31.473+0000",
+      "comp": null,
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-12",
+      "flags": [],
+      "first_seen": "2026-11-30",
       "role": "unclear"
     },
     {
