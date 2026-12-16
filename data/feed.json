@@ -1,15 +1,14 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "new_window_days": 7,
   "warnings": [
-    "avature_feed:Deloitte: zero results for 3+ runs (was returning data)",
-    "workday:Mass General Brigham: fetch failing (4 runs)",
-    "workday:Johnson & Johnson: fetch failing (3 runs)",
-    "workday:Moss: fetch failing (6 runs)",
-    "workday:Duke Energy: fetch failing (6 runs)",
-    "workday:AT&T: fetch failing (6 runs)",
-    "workday:Cleveland Clinic: fetch failing (4 runs)",
-    "workday:AtkinsRéalis: fetch failing (12 runs)"
+    "workday:Mass General Brigham: fetch failing (5 runs)",
+    "workday:Johnson & Johnson: fetch failing (4 runs)",
+    "workday:Moss: fetch failing (7 runs)",
+    "workday:Duke Energy: fetch failing (7 runs)",
+    "workday:AT&T: fetch failing (7 runs)",
+    "workday:Cleveland Clinic: fetch failing (5 runs)",
+    "workday:AtkinsRéalis: fetch failing (13 runs)"
   ],
   "roster": [
     {
@@ -3533,6 +3532,41 @@
       "note": "unknown employer — find direct posting, propose tier",
       "source": "adzuna",
       "first_seen": "2026-12-15"
+    },
+    {
+      "company": "Estuate Inc.",
+      "url": "https://www.adzuna.com/land/ad/5989980767?se=pnz7Og_58RGasIjh1W7pVw&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "company": "TechTu Business Solutions Inc",
+      "url": "https://www.adzuna.com/land/ad/5989970292?se=pnz7Og_58RGasIjh1W7pVw&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "company": "Exl Neo Technologies",
+      "url": "https://www.adzuna.com/land/ad/5964787924?se=pnz7Og_58RGasIjh1W7pVw&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "company": "Innosoul inc",
+      "url": "https://www.adzuna.com/land/ad/6004343590?se=pnz7Og_58RGasIjh1W7pVw&utm_medium=api&utm_source=55569923&v=BBE8023F7E43B6CA6F7A47B35209B834DF072FCB",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "company": "Leidos",
+      "url": "https://www.adzuna.com/land/ad/5997859859?se=pnz7Og_58RGasIjh1W7pVw&utm_medium=api&utm_source=55569923&v=64130AC8C29D09A49313189F595FC7CCBADD921F",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-16"
     }
   ],
   "jobs": [
@@ -3680,23 +3714,6 @@
       "flags": [],
       "first_seen": "2026-07-20",
       "role": "controls",
-      "has_desc": true
-    },
-    {
-      "id": "827308f08705f2d8",
-      "kind": "direct",
-      "company": "Turner & Townsend",
-      "title": "Senior Digital Consultant – Systems, Data & Analytics (Construction)",
-      "location": "New York, New York, US",
-      "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000165369414-senior-digital-consultant-systems-data-analytics-construction-?oga=true",
-      "posted_date": "2026-12-05T02:34:18.585Z",
-      "comp": null,
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-07-29",
-      "role": "systems",
       "has_desc": true
     },
     {
@@ -4132,23 +4149,6 @@
       "has_desc": true
     },
     {
-      "id": "13e80f9fd832b65b",
-      "kind": "direct",
-      "company": "Turner & Townsend",
-      "title": "Senior Digital Consultant – Systems, Data & Analytics (Construction)",
-      "location": "Houston, Texas, US",
-      "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000165369849-senior-digital-consultant-systems-data-analytics-construction-?oga=true",
-      "posted_date": "2026-12-05T02:34:23.460Z",
-      "comp": null,
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-09-26",
-      "role": "systems",
-      "has_desc": true
-    },
-    {
       "id": "e7334de381025365",
       "kind": "direct",
       "company": "Luster National",
@@ -4324,8 +4324,8 @@
       "company": "Bechtel",
       "title": "E&I Superintendent",
       "location": "Lake Charles, Louisiana, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=301049&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-11-13T15:12:01.589+0000",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=300323&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-10-13T22:11:25.308+0000",
       "comp": null,
       "tier": 1,
       "status": "active",
@@ -5145,7 +5145,7 @@
       "company": "TechTu Business Solutions Inc",
       "title": "Solutions Architect  Technical PM - Oracle Primavera Unifier",
       "location": "Pleasanton, Alameda County",
-      "url": "https://www.adzuna.com/land/ad/5989970292?se=zlPeOGL48RGRCLGCtuk_Sw&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
+      "url": "https://www.adzuna.com/land/ad/5989970292?se=pnz7Og_58RGasIjh1W7pVw&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
       "posted_date": "2026-12-04T15:15:10Z",
       "comp": null,
       "tier": 1,
@@ -5247,7 +5247,7 @@
       "company": "Exl Neo Technologies",
       "title": "Oracle Unifier SME",
       "location": "US",
-      "url": "https://www.adzuna.com/land/ad/5964787924?se=zlPeOGL48RGRCLGCtuk_Sw&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
+      "url": "https://www.adzuna.com/land/ad/5964787924?se=pnz7Og_58RGasIjh1W7pVw&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
       "posted_date": "2026-11-13T12:04:18Z",
       "comp": null,
       "tier": 1,
@@ -5720,40 +5720,6 @@
       "has_desc": true
     },
     {
-      "id": "ce56aa3d82572867",
-      "kind": "direct",
-      "company": "Turner & Townsend",
-      "title": "Senior Digital Consultant – Systems, Data & Analytics (Construction)",
-      "location": "San Francisco, California, US",
-      "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000165369769-senior-digital-consultant-systems-data-analytics-construction-?oga=true",
-      "posted_date": "2026-12-05T02:33:58.421Z",
-      "comp": null,
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-12-05",
-      "role": "systems",
-      "has_desc": true
-    },
-    {
-      "id": "a651a11a32791b07",
-      "kind": "direct",
-      "company": "Turner & Townsend",
-      "title": "Senior Digital Consultant – Systems, Data & Analytics (Construction)",
-      "location": "Austin, Texas, US",
-      "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000165369729-senior-digital-consultant-systems-data-analytics-construction-?oga=true",
-      "posted_date": "2026-12-05T02:33:35.740Z",
-      "comp": null,
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-12-05",
-      "role": "systems",
-      "has_desc": true
-    },
-    {
       "id": "77de333997e01716",
       "kind": "direct",
       "company": "Turner & Townsend",
@@ -5776,7 +5742,7 @@
       "company": "Estuate Inc.",
       "title": "Oracle Primavera Unifier- Techno Functional Consultant",
       "location": "Highland Park, Dallas",
-      "url": "https://www.adzuna.com/land/ad/5989980767?se=zlPeOGL48RGRCLGCtuk_Sw&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
+      "url": "https://www.adzuna.com/land/ad/5989980767?se=pnz7Og_58RGasIjh1W7pVw&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
       "posted_date": "2026-12-04T15:19:02Z",
       "comp": null,
       "tier": 1,
@@ -5912,7 +5878,7 @@
       "company": "Leidos",
       "title": "P6/Unifier Project Scheduler",
       "location": "Glendale, Denver",
-      "url": "https://www.adzuna.com/land/ad/5997859859?se=zlPeOGL48RGRCLGCtuk_Sw&utm_medium=api&utm_source=55569923&v=64130AC8C29D09A49313189F595FC7CCBADD921F",
+      "url": "https://www.adzuna.com/land/ad/5997859859?se=pnz7Og_58RGasIjh1W7pVw&utm_medium=api&utm_source=55569923&v=64130AC8C29D09A49313189F595FC7CCBADD921F",
       "posted_date": "2026-12-10T08:16:10Z",
       "comp": null,
       "tier": 1,
@@ -5969,9 +5935,7 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "first_seen": "2026-12-15",
       "role": "field",
       "has_desc": true
@@ -5988,9 +5952,7 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "first_seen": "2026-12-15",
       "role": "unclear",
       "has_desc": true
@@ -6001,17 +5963,34 @@
       "company": "Innosoul inc",
       "title": "Infrastructure PM",
       "location": "Williams, Tulsa County",
-      "url": "https://www.adzuna.com/land/ad/6004343590?se=zlPeOGL48RGRCLGCtuk_Sw&utm_medium=api&utm_source=55569923&v=BBE8023F7E43B6CA6F7A47B35209B834DF072FCB",
+      "url": "https://www.adzuna.com/land/ad/6004343590?se=pnz7Og_58RGasIjh1W7pVw&utm_medium=api&utm_source=55569923&v=BBE8023F7E43B6CA6F7A47B35209B834DF072FCB",
       "posted_date": "2026-12-14T19:51:23Z",
       "comp": null,
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [],
+      "first_seen": "2026-12-15",
+      "role": "unclear",
+      "has_desc": true
+    },
+    {
+      "id": "b06e6b0b7e8e03df",
+      "kind": "direct",
+      "company": "STV",
+      "title": "PMIS Specialist",
+      "location": "Remote Location",
+      "url": "https://stvinc.wd5.myworkdayjobs.com/en-US/stv/job/Remote-Location/PMIS-Specialist_JR6586",
+      "posted_date": "Posted 8 Days Ago",
+      "comp": "$83,978.91 - $95,975.90",
       "tier": 1,
       "status": "active",
       "gone_date": null,
       "flags": [
         "new"
       ],
-      "first_seen": "2026-12-15",
-      "role": "unclear",
+      "first_seen": "2026-12-16",
+      "role": "systems",
       "has_desc": true
     },
     {
@@ -6680,6 +6659,22 @@
       "tier": 1,
       "status": "gone",
       "gone_date": "2026-08-27",
+      "flags": [],
+      "first_seen": "2026-07-29",
+      "role": "systems"
+    },
+    {
+      "id": "827308f08705f2d8",
+      "kind": "direct",
+      "company": "Turner & Townsend",
+      "title": "Senior Digital Consultant – Systems, Data & Analytics (Construction)",
+      "location": "New York, New York, US",
+      "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000165369414-senior-digital-consultant-systems-data-analytics-construction-?oga=true",
+      "posted_date": "2026-12-05T02:34:18.585Z",
+      "comp": null,
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-16",
       "flags": [],
       "first_seen": "2026-07-29",
       "role": "systems"
@@ -8591,6 +8586,22 @@
       "role": "unclear"
     },
     {
+      "id": "13e80f9fd832b65b",
+      "kind": "direct",
+      "company": "Turner & Townsend",
+      "title": "Senior Digital Consultant – Systems, Data & Analytics (Construction)",
+      "location": "Houston, Texas, US",
+      "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000165369849-senior-digital-consultant-systems-data-analytics-construction-?oga=true",
+      "posted_date": "2026-12-05T02:34:23.460Z",
+      "comp": null,
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-16",
+      "flags": [],
+      "first_seen": "2026-09-26",
+      "role": "systems"
+    },
+    {
       "id": "29271c559a4d016e",
       "kind": "board",
       "company": "AtkinsRéalis",
@@ -10308,6 +10319,38 @@
       "flags": [],
       "first_seen": "2026-11-30",
       "role": "unclear"
+    },
+    {
+      "id": "ce56aa3d82572867",
+      "kind": "direct",
+      "company": "Turner & Townsend",
+      "title": "Senior Digital Consultant – Systems, Data & Analytics (Construction)",
+      "location": "San Francisco, California, US",
+      "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000165369769-senior-digital-consultant-systems-data-analytics-construction-?oga=true",
+      "posted_date": "2026-12-05T02:33:58.421Z",
+      "comp": null,
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-16",
+      "flags": [],
+      "first_seen": "2026-12-05",
+      "role": "systems"
+    },
+    {
+      "id": "a651a11a32791b07",
+      "kind": "direct",
+      "company": "Turner & Townsend",
+      "title": "Senior Digital Consultant – Systems, Data & Analytics (Construction)",
+      "location": "Austin, Texas, US",
+      "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000165369729-senior-digital-consultant-systems-data-analytics-construction-?oga=true",
+      "posted_date": "2026-12-05T02:33:35.740Z",
+      "comp": null,
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-16",
+      "flags": [],
+      "first_seen": "2026-12-05",
+      "role": "systems"
     },
     {
       "id": "0f5be6bc2266279b",
