@@ -2,13 +2,15 @@
   "updated": "2026-12-16",
   "new_window_days": 7,
   "warnings": [
-    "workday:Mass General Brigham: fetch failing (5 runs)",
-    "workday:Johnson & Johnson: fetch failing (4 runs)",
-    "workday:Moss: fetch failing (7 runs)",
-    "workday:Duke Energy: fetch failing (7 runs)",
-    "workday:AT&T: fetch failing (7 runs)",
-    "workday:Cleveland Clinic: fetch failing (5 runs)",
-    "workday:AtkinsRéalis: fetch failing (13 runs)"
+    "workday:Accenture: fetch failing (3 runs)",
+    "workday:Mass General Brigham: fetch failing (6 runs)",
+    "workday:PwC: fetch failing (3 runs)",
+    "workday:Johnson & Johnson: fetch failing (5 runs)",
+    "workday:Moss: fetch failing (8 runs)",
+    "workday:Duke Energy: fetch failing (8 runs)",
+    "workday:AT&T: fetch failing (8 runs)",
+    "workday:Cleveland Clinic: fetch failing (6 runs)",
+    "workday:AtkinsRéalis: fetch failing (14 runs)"
   ],
   "roster": [
     {
@@ -3567,6 +3569,55 @@
       "note": "unknown employer — find direct posting, propose tier",
       "source": "adzuna",
       "first_seen": "2026-12-16"
+    },
+    {
+      "company": "Meta",
+      "url": "https://www.metacareers.com/profile/job_details/1380648274069496/",
+      "note": "employer's own search matched 'unifier' but posting text unavailable — verify: Product Marketing Manager, Meta Subscriptions",
+      "source": "meta_graphql:Meta",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "company": "Estuate Inc.",
+      "url": "https://www.adzuna.com/land/ad/5989980767?se=NPl5eI758RGItqoletWahQ&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "company": "TechTu Business Solutions Inc",
+      "url": "https://www.adzuna.com/land/ad/5989970292?se=NPl5eI758RGItqoletWahQ&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "company": "Exl Neo Technologies",
+      "url": "https://www.adzuna.com/land/ad/5964787924?se=NPl5eI758RGItqoletWahQ&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "company": "Innosoul inc",
+      "url": "https://www.adzuna.com/land/ad/6004343590?se=NPl5eI758RGItqoletWahQ&utm_medium=api&utm_source=55569923&v=BBE8023F7E43B6CA6F7A47B35209B834DF072FCB",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "company": "Leidos",
+      "url": "https://www.adzuna.com/land/ad/5997859859?se=NPl5eI758RGItqoletWahQ&utm_medium=api&utm_source=55569923&v=64130AC8C29D09A49313189F595FC7CCBADD921F",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "company": "Metropolitan Transportation Authority",
+      "url": "https://www.adzuna.com/land/ad/5936496971?se=NPl5eI758RGItqoletWahQ&utm_medium=api&utm_source=55569923&v=71426BFC31F42817863F7D2C6512DA38C1CE82E4",
+      "note": "roster company not yet fingerprinted — verify ATS endpoint",
+      "source": "adzuna",
+      "first_seen": "2026-12-16"
     }
   ],
   "jobs": [
@@ -3617,25 +3668,6 @@
       "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=294763&jobPipeline=PhenomCareerSite",
       "posted_date": "2026-06-29T11:16:32.799+0000",
       "comp": "Salary Range: $105,000- $160,200 annually (salary range is based on market data;",
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [
-        "long-posted"
-      ],
-      "first_seen": "2026-07-17",
-      "role": "field",
-      "has_desc": true
-    },
-    {
-      "id": "0d8ba802b86c1207",
-      "kind": "direct",
-      "company": "Bechtel",
-      "title": "Civil/Structural Field Engineer",
-      "location": "New Albany, Ohio, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=302088&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-12-11T22:02:06.390+0000",
-      "comp": null,
       "tier": 1,
       "status": "active",
       "gone_date": null,
@@ -5009,7 +5041,7 @@
       "company": "Metropolitan Transportation Authority",
       "title": "Unifier-Advanced Software Engineer",
       "location": "New York City, New York",
-      "url": "https://www.adzuna.com/land/ad/5936496971?se=SBu9DqD28RGSCe0hnxOY1A&utm_medium=api&utm_source=55569923&v=71426BFC31F42817863F7D2C6512DA38C1CE82E4",
+      "url": "https://www.adzuna.com/land/ad/5936496971?se=NPl5eI758RGItqoletWahQ&utm_medium=api&utm_source=55569923&v=71426BFC31F42817863F7D2C6512DA38C1CE82E4",
       "posted_date": "2026-10-21T04:51:20Z",
       "comp": "$140,828 - $166,223",
       "tier": 1,
@@ -5145,7 +5177,7 @@
       "company": "TechTu Business Solutions Inc",
       "title": "Solutions Architect  Technical PM - Oracle Primavera Unifier",
       "location": "Pleasanton, Alameda County",
-      "url": "https://www.adzuna.com/land/ad/5989970292?se=pnz7Og_58RGasIjh1W7pVw&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
+      "url": "https://www.adzuna.com/land/ad/5989970292?se=NPl5eI758RGItqoletWahQ&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
       "posted_date": "2026-12-04T15:15:10Z",
       "comp": null,
       "tier": 1,
@@ -5247,7 +5279,7 @@
       "company": "Exl Neo Technologies",
       "title": "Oracle Unifier SME",
       "location": "US",
-      "url": "https://www.adzuna.com/land/ad/5964787924?se=pnz7Og_58RGasIjh1W7pVw&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
+      "url": "https://www.adzuna.com/land/ad/5964787924?se=NPl5eI758RGItqoletWahQ&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
       "posted_date": "2026-11-13T12:04:18Z",
       "comp": null,
       "tier": 1,
@@ -5352,7 +5384,7 @@
       "title": "Technical Manager",
       "location": "US-FL-Remote",
       "url": "https://consertus.wd501.myworkdayjobs.com/en-US/consertuscareers/job/US-FL-Remote/Technical-Manager_JR1743",
-      "posted_date": "Posted 26 Days Ago",
+      "posted_date": "Posted 27 Days Ago",
       "comp": null,
       "tier": 1,
       "status": "active",
@@ -5624,7 +5656,7 @@
       "title": "Change Manager",
       "location": "US-NY-Brooklyn",
       "url": "https://consertus.wd501.myworkdayjobs.com/en-US/consertuscareers/job/US-NY-Brooklyn/Change-Manager_JR1751",
-      "posted_date": "Posted 14 Days Ago",
+      "posted_date": "Posted 15 Days Ago",
       "comp": "Compensation Range: $160,000 - $190,000 annually, based on experience and qualifications",
       "tier": 1,
       "status": "active",
@@ -5742,7 +5774,7 @@
       "company": "Estuate Inc.",
       "title": "Oracle Primavera Unifier- Techno Functional Consultant",
       "location": "Highland Park, Dallas",
-      "url": "https://www.adzuna.com/land/ad/5989980767?se=pnz7Og_58RGasIjh1W7pVw&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
+      "url": "https://www.adzuna.com/land/ad/5989980767?se=NPl5eI758RGItqoletWahQ&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
       "posted_date": "2026-12-04T15:19:02Z",
       "comp": null,
       "tier": 1,
@@ -5878,7 +5910,7 @@
       "company": "Leidos",
       "title": "P6/Unifier Project Scheduler",
       "location": "Glendale, Denver",
-      "url": "https://www.adzuna.com/land/ad/5997859859?se=pnz7Og_58RGasIjh1W7pVw&utm_medium=api&utm_source=55569923&v=64130AC8C29D09A49313189F595FC7CCBADD921F",
+      "url": "https://www.adzuna.com/land/ad/5997859859?se=NPl5eI758RGItqoletWahQ&utm_medium=api&utm_source=55569923&v=64130AC8C29D09A49313189F595FC7CCBADD921F",
       "posted_date": "2026-12-10T08:16:10Z",
       "comp": null,
       "tier": 1,
@@ -5963,7 +5995,7 @@
       "company": "Innosoul inc",
       "title": "Infrastructure PM",
       "location": "Williams, Tulsa County",
-      "url": "https://www.adzuna.com/land/ad/6004343590?se=pnz7Og_58RGasIjh1W7pVw&utm_medium=api&utm_source=55569923&v=BBE8023F7E43B6CA6F7A47B35209B834DF072FCB",
+      "url": "https://www.adzuna.com/land/ad/6004343590?se=NPl5eI758RGItqoletWahQ&utm_medium=api&utm_source=55569923&v=BBE8023F7E43B6CA6F7A47B35209B834DF072FCB",
       "posted_date": "2026-12-14T19:51:23Z",
       "comp": null,
       "tier": 1,
@@ -5986,9 +6018,7 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "first_seen": "2026-12-16",
       "role": "systems",
       "has_desc": true
@@ -6090,6 +6120,24 @@
       "status": "gone",
       "gone_date": "2026-08-15",
       "flags": [],
+      "first_seen": "2026-07-17",
+      "role": "field"
+    },
+    {
+      "id": "0d8ba802b86c1207",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "Civil/Structural Field Engineer",
+      "location": "New Albany, Ohio, United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=302088&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-12-11T22:02:06.390+0000",
+      "comp": null,
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-16",
+      "flags": [
+        "long-posted"
+      ],
       "first_seen": "2026-07-17",
       "role": "field"
     },
