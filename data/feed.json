@@ -1,16 +1,17 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "new_window_days": 7,
   "warnings": [
-    "workday:Accenture: fetch failing (3 runs)",
-    "workday:Mass General Brigham: fetch failing (6 runs)",
-    "workday:PwC: fetch failing (3 runs)",
-    "workday:Johnson & Johnson: fetch failing (5 runs)",
-    "workday:Moss: fetch failing (8 runs)",
-    "workday:Duke Energy: fetch failing (8 runs)",
-    "workday:AT&T: fetch failing (8 runs)",
-    "workday:Cleveland Clinic: fetch failing (6 runs)",
-    "workday:AtkinsRéalis: fetch failing (14 runs)"
+    "workday:Accenture: fetch failing (4 runs)",
+    "workday:Mass General Brigham: fetch failing (7 runs)",
+    "workday:Micron: fetch failing (3 runs)",
+    "workday:Intel: fetch failing (3 runs)",
+    "workday:Pfizer: fetch failing (3 runs)",
+    "workday:PwC: fetch failing (4 runs)",
+    "workday:Moss: fetch failing (9 runs)",
+    "workday:Duke Energy: fetch failing (9 runs)",
+    "workday:Cleveland Clinic: fetch failing (7 runs)",
+    "workday:AtkinsRéalis: fetch failing (15 runs)"
   ],
   "roster": [
     {
@@ -3618,6 +3619,48 @@
       "note": "roster company not yet fingerprinted — verify ATS endpoint",
       "source": "adzuna",
       "first_seen": "2026-12-16"
+    },
+    {
+      "company": "Estuate Inc.",
+      "url": "https://www.adzuna.com/land/ad/5989980767?se=3CUE7D368RGkgt5bF6Pdcg&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "company": "TechTu Business Solutions Inc",
+      "url": "https://www.adzuna.com/land/ad/5989970292?se=3CUE7D368RGkgt5bF6Pdcg&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "company": "Exl Neo Technologies",
+      "url": "https://www.adzuna.com/land/ad/5964787924?se=3CUE7D368RGkgt5bF6Pdcg&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "company": "Innosoul inc",
+      "url": "https://www.adzuna.com/land/ad/6004343590?se=3CUE7D368RGkgt5bF6Pdcg&utm_medium=api&utm_source=55569923&v=BBE8023F7E43B6CA6F7A47B35209B834DF072FCB",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "company": "Leidos",
+      "url": "https://www.adzuna.com/land/ad/5997859859?se=3CUE7D368RGkgt5bF6Pdcg&utm_medium=api&utm_source=55569923&v=64130AC8C29D09A49313189F595FC7CCBADD921F",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "company": "The Employee Connect",
+      "url": "https://www.adzuna.com/land/ad/6008535004?se=YNel7D368RGwbfPcJFaBzw&utm_medium=api&utm_source=55569923&v=9757422BB32EFC54BB493E00022EB9BAF0A8CE1F",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-17"
     }
   ],
   "jobs": [
@@ -3806,22 +3849,22 @@
       "role": "systems"
     },
     {
-      "id": "f9ff7d292d91fc13",
-      "kind": "board",
-      "company": "Crystal Management",
-      "title": "Oracle Primavera Unifier Consultant",
-      "location": "Wolf Trap, Halifax County",
-      "url": "https://www.adzuna.com/details/5880812412?utm_medium=api&utm_source=55569923",
-      "posted_date": "2026-09-12T05:27:08Z",
-      "comp": "$101,600 - $152,400",
+      "id": "7ab7020888283021",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "Construction Automation Specialist",
+      "location": "New Albany, Ohio, United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=297566&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-08-11T19:17:20.690+0000",
+      "comp": null,
       "tier": 1,
       "status": "active",
       "gone_date": null,
       "flags": [
         "long-posted"
       ],
-      "first_seen": "2026-08-18",
-      "role": "systems",
+      "first_seen": "2026-08-05",
+      "role": "unclear",
       "has_desc": true
     },
     {
@@ -4009,23 +4052,6 @@
       "has_desc": true
     },
     {
-      "id": "be5e34f47611fb8e",
-      "kind": "direct",
-      "company": "Luster National",
-      "title": "Quality Manager",
-      "location": "New York, New York, United States",
-      "url": "https://job-boards.greenhouse.io/lusternational/jobs/5504581008",
-      "posted_date": "2026-12-07T19:56:24-05:00",
-      "comp": "Salary: $110k-$185k/year ($53-$89/hour)",
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-09-10",
-      "role": "field",
-      "has_desc": true
-    },
-    {
       "id": "89a236e6e36267ed",
       "kind": "direct",
       "company": "Luster National",
@@ -4056,7 +4082,9 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [],
+      "flags": [
+        "long-posted"
+      ],
       "first_seen": "2026-09-18",
       "role": "unclear",
       "has_desc": true
@@ -4161,23 +4189,6 @@
       "flags": [],
       "first_seen": "2026-09-25",
       "role": "controls",
-      "has_desc": true
-    },
-    {
-      "id": "e2a2f73f8d384e71",
-      "kind": "direct",
-      "company": "Luster National",
-      "title": "Quality Manager",
-      "location": "Sacramento, California, United States",
-      "url": "https://job-boards.greenhouse.io/lusternational/jobs/5493029008",
-      "posted_date": "2026-11-30T12:17:45-05:00",
-      "comp": "Salary: $110k-$185k/year ($53-$89/hour)",
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-09-25",
-      "role": "field",
       "has_desc": true
     },
     {
@@ -4778,23 +4789,6 @@
       "has_desc": true
     },
     {
-      "id": "92a46d9a489192e6",
-      "kind": "board",
-      "company": "Veracity Ventures Inc.",
-      "title": "Energy Supply Software Configuration Analyst",
-      "location": "Detroit, Wayne County",
-      "url": "https://www.adzuna.com/land/ad/5971110321?se=uEl1mRr18RGJr9ha3Bi2yQ&utm_medium=api&utm_source=55569923&v=1F4B125679E8D1CC5D56C8673F6FC68225B8DB7C",
-      "posted_date": "2026-11-19T00:17:24Z",
-      "comp": null,
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-10-23",
-      "role": "systems",
-      "has_desc": true
-    },
-    {
       "id": "721ae03f2609ce50",
       "kind": "direct",
       "company": "Oracle",
@@ -5104,23 +5098,6 @@
       "has_desc": true
     },
     {
-      "id": "415d1e61b5eafa64",
-      "kind": "direct",
-      "company": "Bechtel",
-      "title": "Lead Piping Superintendent",
-      "location": "Lake Charles, Louisiana, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=300730&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-10-28T16:10:21.920+0000",
-      "comp": null,
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-10-29",
-      "role": "field",
-      "has_desc": true
-    },
-    {
       "id": "2dea7306088c8743",
       "kind": "direct",
       "company": "Consertus",
@@ -5177,7 +5154,7 @@
       "company": "TechTu Business Solutions Inc",
       "title": "Solutions Architect  Technical PM - Oracle Primavera Unifier",
       "location": "Pleasanton, Alameda County",
-      "url": "https://www.adzuna.com/land/ad/5989970292?se=NPl5eI758RGItqoletWahQ&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
+      "url": "https://www.adzuna.com/land/ad/5989970292?se=3CUE7D368RGkgt5bF6Pdcg&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
       "posted_date": "2026-12-04T15:15:10Z",
       "comp": null,
       "tier": 1,
@@ -5279,7 +5256,7 @@
       "company": "Exl Neo Technologies",
       "title": "Oracle Unifier SME",
       "location": "US",
-      "url": "https://www.adzuna.com/land/ad/5964787924?se=NPl5eI758RGItqoletWahQ&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
+      "url": "https://www.adzuna.com/land/ad/5964787924?se=3CUE7D368RGkgt5bF6Pdcg&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
       "posted_date": "2026-11-13T12:04:18Z",
       "comp": null,
       "tier": 1,
@@ -5384,7 +5361,7 @@
       "title": "Technical Manager",
       "location": "US-FL-Remote",
       "url": "https://consertus.wd501.myworkdayjobs.com/en-US/consertuscareers/job/US-FL-Remote/Technical-Manager_JR1743",
-      "posted_date": "Posted 27 Days Ago",
+      "posted_date": "Posted 28 Days Ago",
       "comp": null,
       "tier": 1,
       "status": "active",
@@ -5656,7 +5633,7 @@
       "title": "Change Manager",
       "location": "US-NY-Brooklyn",
       "url": "https://consertus.wd501.myworkdayjobs.com/en-US/consertuscareers/job/US-NY-Brooklyn/Change-Manager_JR1751",
-      "posted_date": "Posted 15 Days Ago",
+      "posted_date": "Posted 16 Days Ago",
       "comp": "Compensation Range: $160,000 - $190,000 annually, based on experience and qualifications",
       "tier": 1,
       "status": "active",
@@ -5774,7 +5751,7 @@
       "company": "Estuate Inc.",
       "title": "Oracle Primavera Unifier- Techno Functional Consultant",
       "location": "Highland Park, Dallas",
-      "url": "https://www.adzuna.com/land/ad/5989980767?se=NPl5eI758RGItqoletWahQ&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
+      "url": "https://www.adzuna.com/land/ad/5989980767?se=3CUE7D368RGkgt5bF6Pdcg&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
       "posted_date": "2026-12-04T15:19:02Z",
       "comp": null,
       "tier": 1,
@@ -5910,7 +5887,7 @@
       "company": "Leidos",
       "title": "P6/Unifier Project Scheduler",
       "location": "Glendale, Denver",
-      "url": "https://www.adzuna.com/land/ad/5997859859?se=NPl5eI758RGItqoletWahQ&utm_medium=api&utm_source=55569923&v=64130AC8C29D09A49313189F595FC7CCBADD921F",
+      "url": "https://www.adzuna.com/land/ad/5997859859?se=3CUE7D368RGkgt5bF6Pdcg&utm_medium=api&utm_source=55569923&v=64130AC8C29D09A49313189F595FC7CCBADD921F",
       "posted_date": "2026-12-10T08:16:10Z",
       "comp": null,
       "tier": 1,
@@ -5995,7 +5972,7 @@
       "company": "Innosoul inc",
       "title": "Infrastructure PM",
       "location": "Williams, Tulsa County",
-      "url": "https://www.adzuna.com/land/ad/6004343590?se=NPl5eI758RGItqoletWahQ&utm_medium=api&utm_source=55569923&v=BBE8023F7E43B6CA6F7A47B35209B834DF072FCB",
+      "url": "https://www.adzuna.com/land/ad/6004343590?se=3CUE7D368RGkgt5bF6Pdcg&utm_medium=api&utm_source=55569923&v=BBE8023F7E43B6CA6F7A47B35209B834DF072FCB",
       "posted_date": "2026-12-14T19:51:23Z",
       "comp": null,
       "tier": 1,
@@ -6020,6 +5997,101 @@
       "gone_date": null,
       "flags": [],
       "first_seen": "2026-12-16",
+      "role": "systems",
+      "has_desc": true
+    },
+    {
+      "id": "3ba1f83d3e5896cb",
+      "kind": "direct",
+      "company": "Consertus",
+      "title": "Mid-Level Integration/Software Developer",
+      "location": "CO-Remote",
+      "url": "https://consertus.wd501.myworkdayjobs.com/en-US/consertuscareers/job/CO-Remote/Mid-Level-Integration-Software-Developer_JR1790",
+      "posted_date": "Posted Yesterday",
+      "comp": "compensation range $120,000 - $150,000",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-12-17",
+      "role": "systems",
+      "has_desc": true
+    },
+    {
+      "id": "89c5a0674005ef55",
+      "kind": "direct",
+      "company": "Luster National",
+      "title": "Senior Right of Way Engineer",
+      "location": "Sacramento, California, United States",
+      "url": "https://job-boards.greenhouse.io/lusternational/jobs/5512654008",
+      "posted_date": "2026-12-17T12:08:20-05:00",
+      "comp": "Salary: $105k-$215k/year ($50-$103/hour)",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-12-17",
+      "role": "unclear",
+      "has_desc": true
+    },
+    {
+      "id": "bc52c8feb58f1924",
+      "kind": "direct",
+      "company": "Luster National",
+      "title": "Senior Right of Way Engineer",
+      "location": "Seattle, Washington, United States",
+      "url": "https://job-boards.greenhouse.io/lusternational/jobs/5511735008",
+      "posted_date": "2026-12-17T12:11:16-05:00",
+      "comp": "Salary: $120k-$215k/year ($58-$103/hour)",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-12-17",
+      "role": "unclear",
+      "has_desc": true
+    },
+    {
+      "id": "59439d91d6ec8d38",
+      "kind": "direct",
+      "company": "Luster National",
+      "title": "Senior Right of Way Engineer",
+      "location": "Fresno, California, United States",
+      "url": "https://job-boards.greenhouse.io/lusternational/jobs/5512670008",
+      "posted_date": "2026-12-17T12:11:44-05:00",
+      "comp": "Salary: $105k-$215k/year ($50-$103/hour)",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-12-17",
+      "role": "unclear",
+      "has_desc": true
+    },
+    {
+      "id": "2b5a7678182e7058",
+      "kind": "board",
+      "company": "The Employee Connect",
+      "title": "Energy Supply Software Configuration Analyst",
+      "location": "Jackson, Jackson County",
+      "url": "https://www.adzuna.com/land/ad/6008535004?se=YNel7D368RGwbfPcJFaBzw&utm_medium=api&utm_source=55569923&v=9757422BB32EFC54BB493E00022EB9BAF0A8CE1F",
+      "posted_date": "2026-12-17T11:07:18Z",
+      "comp": null,
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-12-17",
       "role": "systems",
       "has_desc": true
     },
@@ -6956,22 +7028,6 @@
       "role": "unclear"
     },
     {
-      "id": "7ab7020888283021",
-      "kind": "direct",
-      "company": "Bechtel",
-      "title": "Construction Automation Specialist",
-      "location": "New Albany, Ohio, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=297566&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-08-11T19:17:20.690+0000",
-      "comp": null,
-      "tier": 1,
-      "status": "gone",
-      "gone_date": "2026-10-28",
-      "flags": [],
-      "first_seen": "2026-08-05",
-      "role": "unclear"
-    },
-    {
       "id": "196ad4a96942b3b4",
       "kind": "direct",
       "company": "Bechtel",
@@ -7444,6 +7500,24 @@
       "flags": [],
       "first_seen": "2026-08-18",
       "role": "controls"
+    },
+    {
+      "id": "f9ff7d292d91fc13",
+      "kind": "board",
+      "company": "Crystal Management",
+      "title": "Oracle Primavera Unifier Consultant",
+      "location": "Wolf Trap, Halifax County",
+      "url": "https://www.adzuna.com/details/5880812412?utm_medium=api&utm_source=55569923",
+      "posted_date": "2026-09-12T05:27:08Z",
+      "comp": "$101,600 - $152,400",
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-17",
+      "flags": [
+        "long-posted"
+      ],
+      "first_seen": "2026-08-18",
+      "role": "systems"
     },
     {
       "id": "c104adcaa908b5f1",
@@ -8102,6 +8176,22 @@
       "role": "unclear"
     },
     {
+      "id": "be5e34f47611fb8e",
+      "kind": "direct",
+      "company": "Luster National",
+      "title": "Quality Manager",
+      "location": "New York, New York, United States",
+      "url": "https://job-boards.greenhouse.io/lusternational/jobs/5504581008",
+      "posted_date": "2026-12-07T19:56:24-05:00",
+      "comp": "Salary: $110k-$185k/year ($53-$89/hour)",
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-17",
+      "flags": [],
+      "first_seen": "2026-09-10",
+      "role": "field"
+    },
+    {
       "id": "c96fbd6eb2cddf8d",
       "kind": "direct",
       "company": "Luster National",
@@ -8616,6 +8706,22 @@
       "flags": [],
       "first_seen": "2026-09-25",
       "role": "controls"
+    },
+    {
+      "id": "e2a2f73f8d384e71",
+      "kind": "direct",
+      "company": "Luster National",
+      "title": "Quality Manager",
+      "location": "Sacramento, California, United States",
+      "url": "https://job-boards.greenhouse.io/lusternational/jobs/5493029008",
+      "posted_date": "2026-11-30T12:17:45-05:00",
+      "comp": "Salary: $110k-$185k/year ($53-$89/hour)",
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-17",
+      "flags": [],
+      "first_seen": "2026-09-25",
+      "role": "field"
     },
     {
       "id": "55837f23ff2e3f56",
@@ -9757,6 +9863,22 @@
       "role": "unclear"
     },
     {
+      "id": "92a46d9a489192e6",
+      "kind": "board",
+      "company": "Veracity Ventures Inc.",
+      "title": "Energy Supply Software Configuration Analyst",
+      "location": "Detroit, Wayne County",
+      "url": "https://www.adzuna.com/land/ad/5971110321?se=uEl1mRr18RGJr9ha3Bi2yQ&utm_medium=api&utm_source=55569923&v=1F4B125679E8D1CC5D56C8673F6FC68225B8DB7C",
+      "posted_date": "2026-11-19T00:17:24Z",
+      "comp": null,
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-17",
+      "flags": [],
+      "first_seen": "2026-10-23",
+      "role": "systems"
+    },
+    {
       "id": "8b1efa0f86773e98",
       "kind": "direct",
       "company": "Bechtel",
@@ -9823,6 +9945,22 @@
       ],
       "first_seen": "2026-10-29",
       "role": "systems"
+    },
+    {
+      "id": "415d1e61b5eafa64",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "Lead Piping Superintendent",
+      "location": "Lake Charles, Louisiana, United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=300730&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-10-28T16:10:21.920+0000",
+      "comp": null,
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-17",
+      "flags": [],
+      "first_seen": "2026-10-29",
+      "role": "field"
     },
     {
       "id": "93fc11b9f8698f1f",
