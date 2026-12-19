@@ -1,4 +1,4 @@
-Requisition ID: 302463
+Requisition ID: 302464
  
  
 Relocation Authorized: National - Single
@@ -21,9 +21,9 @@ Impact Report
 . 
 Project Overview:
  
-Bechtel is building a semiconductor manufacturing plant in New Albany, Ohio. We are partnering with the North America Building Trades Unions and suppliers to create several thousand new jobs and work with local education organizations to implement new training programs that will support the future talent pipeline. Bechtel Manufacturing & Technology, Inc. offers engineering, procurement, and construction services for customers in the semiconductor manufacturing, electric vehicle, and data center markets. Headquartered in Reston, Virginia, the M&T global business unit also includes colleagues working in Arizona, Ohio, Texas, India, and additional project locations around the world.
+Bechtel is building a semiconductor manufacturing plant in New Albany, Ohio. We are partnering with the North America Building Trades Unions and suppliers to create several thousand new jobs and work with local education organizations to implement new training programs that will support the future talent pipeline. Bechtel Manufacturing & Technology, Inc. offers engineering, procurement, and construction services for customers in the semiconductor manufacturing, electric vehicle, and data center markets. Headquartered in Reston, Virginia, the M&T global business unit also includes colleagues working in Arizona, Ohio, Texas, India, and additional project locations around the world. 
 Job Summary:
  
-In this role, you will implement and maintain global construction field welding programs and provide specialized w
+In this role, you will implement and maintain global construction field welding programs and provide specialized 
 
 [Truncated for this view — full text at the posting link]
