@@ -18,13 +18,14 @@ from bs4 import BeautifulSoup
 UA = {"User-Agent": "unifier-jobs-aggregator (personal job search; contact via repo)"}
 TIMEOUT = 30
 
-# Postings already in the store, keyed by URL: {url: {"description", "location"}}.
+# Postings already in the store, keyed by URL:
+# {url: {"title", "description", "location", "active"}}.
 # main.run() fills this before the direct monitors so adapters can skip
 # re-downloading detail pages they have already read. Workday is the reason:
 # see _wd_request.
 KNOWN = {}
 
-# Workday URLs read recently whose description did NOT mention the keyword.
+# Workday/Meta URLs read recently whose description did NOT mention the keyword.
 # Workday's search is fuzzy ("unifier" matches "Unified Memory", CUCM...), so
 # big tenants return ~20 irrelevant postings daily; re-reading them was ~150
 # of the ~170 requests per run. main.run() loads only entries younger than
@@ -168,6 +169,24 @@ def fetch_google_careers(co, query):
     return out, True, None
 
 
+def _orc_text(item):
+    """Full public posting text for one ORC requisition. The page a candidate
+    sees is built from three separate fields; reading only the description
+    silently dropped 7 live US postings (5 Oracle, 2 Hill) that name Unifier
+    under responsibilities or qualifications (found 2026-12-20).
+    CorporateDescriptionStr is left out on purpose: it is company boilerplate,
+    so a product name there would match every posting on the site."""
+    parts = []
+    for label, field in ((None, "ExternalDescriptionStr"),
+                         ("Responsibilities", "ExternalResponsibilitiesStr"),
+                         ("Qualifications", "ExternalQualificationsStr")):
+        text = _clean_html(item.get(field))
+        # some employers paste the same text into two fields
+        if text and not any(text in p for p in parts):
+            parts.append(f"{label}\n{text}" if label else text)
+    return "\n\n".join(parts) or None
+
+
 def fetch_oracle_orc(co, query):
     base = co["url"].rstrip("/")
     site = co["site_number"]
@@ -214,7 +233,7 @@ def fetch_oracle_orc(co, query):
             if d.ok:
                 di = d.json().get("items", [])
                 if di:
-                    desc = _clean_html(di[0].get("ExternalDescriptionStr"))
+                    desc = _orc_text(di[0])
         except Exception:
             pass
         job_base = co.get("job_url_base",
@@ -727,6 +746,9 @@ def fetch_jobvite(co, query):
     return out, True, len(hrefs)
 
 
+META_JOB_URL = "https://www.metacareers.com/profile/job_details/{}/"
+
+
 def _meta_job_detail(session, job_id):
     """Posting text + posted date for one Meta job, from the schema.org
     JobPosting JSON-LD embedded in job_details. The search API returns titles
@@ -743,9 +765,7 @@ def _meta_job_detail(session, job_id):
     is in no server response, so comp stays "Not listed" for Meta.
     """
     try:
-        r = session.get(
-            f"https://www.metacareers.com/profile/job_details/{job_id}/",
-            timeout=TIMEOUT)
+        r = session.get(META_JOB_URL.format(job_id), timeout=TIMEOUT)
         if not r.ok:
             return None, None
         t = r.text
@@ -755,6 +775,16 @@ def _meta_job_detail(session, job_id):
     if o is None:
         return None, None
     return _ld_text(o), o.get("datePosted")
+
+
+# Meta's search does NOT index the full posting text: on 2026-12-20 "unifier"
+# returned 2 of the 10 live postings whose body names Unifier, and missed two
+# that list "Proficient in Oracle Unifier" as a minimum qualification. So cast
+# a wide net over their data-center construction org and let the keyword filter
+# read each description. 31 terms / 352 postings found the same 10; these four
+# overlap heavily on purpose, so no posting depends on a single term's ranking.
+META_WIDE_TERMS = ("data center development", "data center construction",
+                   "project controls", "construction")
 
 
 def fetch_meta_graphql(co, query):
@@ -775,11 +805,11 @@ def fetch_meta_graphql(co, query):
             "av": "0", "__user": "0", "__a": "1", "__comet_req": "31", "lsd": lsd,
             "jazoest": jazoest, "fb_api_caller_class": "RelayModern",
             "fb_api_req_friendly_name": "CPJobSearchSourceQuery",
-            # FIFTY, not FIVE: the search is relevance-ranked but real matches
-            # are not always in the top 5, and "TWENTY" is not a valid enum
-            # (it returns null). Irrelevant extras are dropped by the keyword
-            # filter once their descriptions are fetched.
-            "variables": json.dumps({"search_input": {"q": q, "results_per_page": "FIFTY"}}),
+            # Relevance-ranked, and a page argument is ignored, so take the
+            # largest page. HUNDRED is valid; "TWENTY"/"ONE_HUNDRED" return
+            # null. Irrelevant extras are dropped by the keyword filter once
+            # their descriptions are fetched.
+            "variables": json.dumps({"search_input": {"q": q, "results_per_page": "HUNDRED"}}),
             "server_timestamps": "true", "doc_id": doc_id},
             headers={"x-fb-lsd": lsd,
                      "Content-Type": "application/x-www-form-urlencoded"},
@@ -796,20 +826,41 @@ def fetch_meta_graphql(co, query):
         # Meta pads empty searches with "featured jobs" filler; anything that
         # also comes back for a nonsense query is noise, not a keyword match.
         noise = {j.get("id") for j in (search("zzqxvwy999") or [])}
-        for q in (query, "Primavera"):
-            for j in search(q) or []:
+        exact = (query, "Primavera")
+        for q in (*exact, *META_WIDE_TERMS):
+            results = search(q)
+            if results is None and q in META_WIDE_TERMS:
+                ok = False      # partial sweep: never let expiry act on it
+            for j in results or []:
                 jid = j.get("id")
                 if not jid or jid in seen or jid in noise:
                     continue
                 seen.add(jid)
+                url = META_JOB_URL.format(jid)
+                if url in CHECKED:  # read recently; didn't mention the keyword
+                    continue
                 desc, posted = _meta_job_detail(s, jid)
                 out.append({
                     "company": co["name"], "title": j.get("title"),
                     "location": "; ".join(j.get("locations") or []) or None,
-                    "url": f"https://www.metacareers.com/profile/job_details/{jid}/",
-                    "posted_date": posted,
-                    "description": desc,
-                    "search_matched": True,
+                    "url": url, "posted_date": posted,
+                    "description": desc or KNOWN.get(url, {}).get("description"),
+                    # Only an exact-term hit with unreadable text deserves
+                    # triage; a wide-net hit says nothing about Unifier.
+                    "search_matched": q in exact,
+                })
+        # A stored posting can slip out of the ranked results while still open.
+        # Its own page settles it: closed postings serve no JobPosting data.
+        for url, known in KNOWN.items():
+            m = re.search(r"metacareers\.com/.*?job_details/(\d+)", url)
+            if not m or m.group(1) in seen or not known.get("active"):
+                continue
+            desc, posted = _meta_job_detail(s, m.group(1))
+            if desc:
+                out.append({
+                    "company": co["name"], "title": known.get("title"),
+                    "location": known.get("location"), "url": url,
+                    "posted_date": posted, "description": desc,
                 })
         inventory = len(search("engineer") or [])  # aliveness: common term
     except Exception:

@@ -18,7 +18,43 @@
 # Matching is by URL substring, so use the stable job id rather than the whole
 # URL. Cards rendered from an override are badged "comp copied by hand".
 overrides:
-  - url_contains: "job_details/1012709678418823"
-    comp: "United States of America: $150,000/year to $209,000/year + bonus + equity + benefits"
-    note: Meta Systems Architect, Data Center Design and Construction
-    checked: 2026-08-12
+  - url_contains: "job_details/1440039554993527"
+    comp: "United States of America: $272,000/year to $330,000/year + bonus + equity + benefits"
+    note: "Meta Area Project Controls Lead, Leased - Data Center Development"
+    checked: 2026-12-20
+  - url_contains: "job_details/968590792368057"
+    comp: "United States of America: $272,000/year to $330,000/year + bonus + equity + benefits"
+    note: "Meta Area Project Controls Lead, Mega Campus"
+    checked: 2026-12-20
+  - url_contains: "job_details/28014079301609056"
+    comp: "United States of America: $272,000/year to $330,000/year + bonus + equity + benefits"
+    note: "Meta Area Project Controls Manager, Data Center Construction"
+    checked: 2026-12-20
+  - url_contains: "job_details/1766747367945068"
+    comp: "United States of America: $272,000/year to $330,000/year + bonus + equity + benefits"
+    note: "Meta MOFE Deployment"
+    checked: 2026-12-20
+  - url_contains: "job_details/2502850056895620"
+    comp: "United States of America: $313,000/year to $379,000/year + bonus + equity + benefits"
+    note: "Meta Senior Project Controls & Risk Strategist, Data Center Development"
+    checked: 2026-12-20
+  - url_contains: "job_details/4276370712655722"
+    comp: "United States of America: $313,000/year to $379,000/year + bonus + equity + benefits"
+    note: "Meta Global Schedule & Technical Integration Manager, Data Centers"
+    checked: 2026-12-20
+  - url_contains: "job_details/1144873634774403"
+    comp: "United States of America: $313,000/year to $379,000/year + bonus + equity + benefits"
+    note: "Meta Campus Construction Manager"
+    checked: 2026-12-20
+  - url_contains: "job_details/1413600470222789"
+    comp: "United States of America: $360,000/year to $403,000/year + bonus + equity + benefits"
+    note: "Meta Gigawatt Site Project Director, Data Centers"
+    checked: 2026-12-20
+  - url_contains: "job_details/1672589297827250"
+    comp: "United States of America: $170,000/year to $234,000/year + bonus + equity + benefits"
+    note: "Meta Design Project Lead, Data Center Design and Construction"
+    checked: 2026-12-20
+  - url_contains: "job_details/2157719081820509"
+    comp: "United States of America: $170,000/year to $234,000/year + bonus + equity + benefits"
+    note: "Meta Architect: Building, Site & Sustainability Engineering Team"
+    checked: 2026-12-20

@@ -145,10 +145,15 @@ def run():
     sources_ok = set()
 
     # Let adapters skip re-reading postings we already hold (see sources.KNOWN).
-    sources.KNOWN = {j["url"]: {"description": j.get("description"),
-                                "location": j.get("location")}
-                     for j in store.values() if j.get("url") and j.get("description")}
-    # ...and Workday postings recently read and found not to mention the
+    # Closed records first, so an active record wins when two share a URL.
+    sources.KNOWN = {j["url"]: {"title": j.get("title"),
+                                "description": j.get("description"),
+                                "location": j.get("location"),
+                                "active": j.get("status") == "active"}
+                     for j in sorted(store.values(),
+                                     key=lambda x: x.get("status") == "active")
+                     if j.get("url") and j.get("description")}
+    # ...and Workday/Meta postings recently read and found not to mention the
     # keyword (see sources.CHECKED). Entries past the window are dropped, so
     # every posting is re-read at least weekly in case it was edited.
     wd_checked = {u: d for u, d in models.load_json(WD_CHECKED, {}).items()
@@ -157,11 +162,11 @@ def run():
     sources.CHECKED = set(wd_checked)
 
     def remember_wd_negative(co, r):
-        """Cache a Workday posting as not-for-this-board — ONLY when its
+        """Cache a Workday or Meta posting as not-for-this-board — ONLY when its
         description really loaded. A throttled (429) detail fetch also lands
         here with no description; caching that as irrelevant would hide a real
         job for a week."""
-        if co["ats"] == "workday" and r.get("description") and r.get("url"):
+        if co["ats"] in ("workday", "meta_graphql") and r.get("description") and r.get("url"):
             wd_checked[r["url"]] = today
 
     # ---- direct monitors ----

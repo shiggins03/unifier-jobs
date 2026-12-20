@@ -236,7 +236,42 @@ Actions log, iterate. `run_adapter()` exercises a real adapter end-to-end
 before trusting it in the daily run. Keep `main()` empty between
 investigations.
 
-## Current state (update this section when you change it) — as of 2026-11-19
+## Current state (update this section when you change it) — as of 2026-12-20
+
+- **Blind-spot audit: a monitor can be healthy and still miss jobs.** Two real
+  gaps, both silent (inventory fine, no warning), hid 15 live US postings:
+  - **Meta's search is not full-text.** "unifier" returned 2 of 10 live
+    postings naming it. `fetch_meta_graphql` now also sweeps
+    `META_WIDE_TERMS` (100 per term) and lets the keyword filter read each
+    description; non-matches go in the same 7-day cache as Workday
+    (`data/workday_checked.json`), so ~220 detail reads cold, ~10 warm.
+    Wide-net hits with unreadable text are NOT triaged (only exact-term hits
+    are). Stored postings that slip out of the ranking are re-checked on their
+    own page: a closed Meta posting serves no JSON-LD.
+  - **ORC postings have three text fields.** The adapter read only
+    `ExternalDescriptionStr`; Unifier is often under
+    `ExternalResponsibilitiesStr` / `ExternalQualificationsStr`. `_orc_text()`
+    joins all three (not the corporate boilerplate). Recovered 5 Oracle + 2
+    Hill postings.
+- Method, if repeated: run each adapter with broad terms (project controls,
+  construction, capital projects, PMIS, primavera), keyword-filter the text,
+  diff against the "unifier" search. An audit that reuses the adapter shares
+  its parsing bugs — that is how ORC first looked clean. Also compare raw fields.
+- Result for every other search-based monitor: no US posting missed. Workday
+  reads only the first 20 hits; paging past it for NVIDIA, Intel, Booz Allen,
+  AtkinsRéalis (all) and Accenture (first 400 of 1,106) found nothing in the US.
+- Google: 443 construction/project-controls postings read, none name Unifier.
+  Its "unifier" search stems to "unify/unified". The monitor still only checks
+  the "primavera" results page, so a posting naming Unifier but not Primavera
+  would be missed; the page embeds full job JSON (`ds:1`) if an adapter is
+  ever wanted.
+- Data-center firms checked 2026-12-17, zero Unifier postings, NOT added: QTS,
+  Vantage, STACK, Aligned, CyrusOne, Equinix, Flexential, T5, Rowan, Stream,
+  HITT, Fortis, Southland, Primoris, Faith Technologies. Lambda (Ashby, no
+  adapter here) had two cost roles naming Unifier; not added, owner not asked
+  for it yet.
+
+## Previous state — as of 2026-11-19
 
 - **Workday is rate-limited on the GitHub runner — HTTP 429 from Cloudflare.**
   From ~2026-11-16, 15 of 17 Workday monitors hit `fetch failing (3 runs)`.
