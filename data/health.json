@@ -29,7 +29,7 @@
       0,
       0
     ],
-    "fail_streak": 1,
+    "fail_streak": 2,
     "last_run": "2026-12-20",
     "inventory": 2000
   },
@@ -41,7 +41,7 @@
       0,
       0
     ],
-    "fail_streak": 7,
+    "fail_streak": 0,
     "last_run": "2026-12-20",
     "inventory": 2000
   },
@@ -145,17 +145,14 @@
     "last_run": "2026-07-17"
   },
   "_warnings": [
-    "workday:Accenture: fetch failing (7 runs)",
-    "workday:Mass General Brigham: fetch failing (10 runs)",
-    "workday:Micron: fetch failing (6 runs)",
-    "workday:PwC: fetch failing (7 runs)",
-    "workday:Cleveland Clinic: fetch failing (10 runs)",
-    "workday:AtkinsRéalis: fetch failing (18 runs)"
+    "workday:Mass General Brigham: fetch failing (11 runs)",
+    "workday:Cleveland Clinic: fetch failing (11 runs)",
+    "workday:AtkinsRéalis: fetch failing (19 runs)"
   ],
   "workday:Consertus": {
     "counts": [
       4,
-      4,
+      5,
       5,
       5,
       5
@@ -166,9 +163,9 @@
   },
   "greenhouse:Luster National": {
     "counts": [
-      51,
       54,
       54,
+      60,
       60,
       60
     ],
@@ -182,10 +179,10 @@
       2,
       2,
       2,
-      2
+      10
     ],
     "fail_streak": 0,
-    "inventory": 49,
+    "inventory": 88,
     "last_run": "2026-12-20"
   },
   "oracle_orc:Oracle": {
@@ -194,11 +191,11 @@
       3,
       3,
       3,
-      3
+      8
     ],
     "fail_streak": 0,
     "last_run": "2026-12-20",
-    "inventory": 3414
+    "inventory": 3407
   },
   "avature_feed:Deloitte": {
     "counts": [
@@ -213,14 +210,14 @@
   },
   "phenom:Bechtel": {
     "counts": [
-      28,
       29,
+      33,
       33,
       33,
       33
     ],
     "fail_streak": 0,
-    "inventory": 1218,
+    "inventory": 1219,
     "last_run": "2026-12-20"
   },
   "smartrecruiters:Turner & Townsend": {
@@ -243,7 +240,7 @@
       0,
       0
     ],
-    "fail_streak": 10,
+    "fail_streak": 11,
     "inventory": 2000,
     "last_run": "2026-12-20"
   },
@@ -266,7 +263,7 @@
       8,
       8
     ],
-    "fail_streak": 0,
+    "fail_streak": 1,
     "inventory": 390,
     "last_run": "2026-12-20"
   },
@@ -276,7 +273,7 @@
       0,
       0,
       0,
-      0
+      2
     ],
     "fail_streak": 0,
     "inventory": 260,
@@ -314,7 +311,7 @@
       0,
       0
     ],
-    "fail_streak": 1,
+    "fail_streak": 2,
     "inventory": 2000,
     "last_run": "2026-12-20"
   },
@@ -326,8 +323,8 @@
       1,
       1
     ],
-    "fail_streak": 6,
-    "inventory": 3056,
+    "fail_streak": 0,
+    "inventory": 3070,
     "last_run": "2026-12-20"
   },
   "workday:Intel": {
@@ -338,7 +335,7 @@
       0,
       0
     ],
-    "fail_streak": 1,
+    "fail_streak": 0,
     "inventory": 920,
     "last_run": "2026-12-20"
   },
@@ -350,7 +347,7 @@
       0,
       0
     ],
-    "fail_streak": 1,
+    "fail_streak": 2,
     "inventory": 536,
     "last_run": "2026-12-20"
   },
@@ -362,14 +359,14 @@
       0,
       0
     ],
-    "fail_streak": 7,
+    "fail_streak": 0,
     "inventory": 3622,
     "last_run": "2026-12-20"
   },
   "phenom:Eli Lilly": {
     "counts": [
       16,
-      16,
+      12,
       12,
       12,
       12
@@ -386,7 +383,7 @@
       0,
       0
     ],
-    "fail_streak": 1,
+    "fail_streak": 0,
     "inventory": 1601,
     "last_run": "2026-12-20"
   },
@@ -408,10 +405,10 @@
   },
   "adzuna": {
     "counts": [
-      12,
       11,
       10,
       11,
+      10,
       10
     ],
     "fail_streak": 0,
@@ -437,7 +434,7 @@
       0,
       0
     ],
-    "fail_streak": 0,
+    "fail_streak": 1,
     "inventory": 129,
     "last_run": "2026-12-20"
   },
@@ -461,7 +458,7 @@
       0,
       0
     ],
-    "fail_streak": 0,
+    "fail_streak": 1,
     "inventory": 69,
     "last_run": "2026-12-20"
   },
@@ -521,7 +518,7 @@
       0,
       0
     ],
-    "fail_streak": 0,
+    "fail_streak": 1,
     "inventory": 1165,
     "last_run": "2026-12-20"
   },
@@ -533,7 +530,7 @@
       0,
       0
     ],
-    "fail_streak": 10,
+    "fail_streak": 11,
     "inventory": 2327,
     "last_run": "2026-12-20"
   },
@@ -546,7 +543,7 @@
       0
     ],
     "fail_streak": 0,
-    "inventory": 1995,
+    "inventory": 1979,
     "last_run": "2026-12-20"
   },
   "workday:AtkinsRéalis": {
@@ -557,7 +554,7 @@
       1,
       1
     ],
-    "fail_streak": 18,
+    "fail_streak": 19,
     "inventory": 2000,
     "last_run": "2026-12-20"
   },

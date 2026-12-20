@@ -2,12 +2,9 @@
   "updated": "2026-12-20",
   "new_window_days": 7,
   "warnings": [
-    "workday:Accenture: fetch failing (7 runs)",
-    "workday:Mass General Brigham: fetch failing (10 runs)",
-    "workday:Micron: fetch failing (6 runs)",
-    "workday:PwC: fetch failing (7 runs)",
-    "workday:Cleveland Clinic: fetch failing (10 runs)",
-    "workday:AtkinsRéalis: fetch failing (18 runs)"
+    "workday:Mass General Brigham: fetch failing (11 runs)",
+    "workday:Cleveland Clinic: fetch failing (11 runs)",
+    "workday:AtkinsRéalis: fetch failing (19 runs)"
   ],
   "roster": [
     {
@@ -3755,6 +3752,34 @@
       "note": "unknown employer — find direct posting, propose tier",
       "source": "adzuna",
       "first_seen": "2026-12-20"
+    },
+    {
+      "company": "Estuate Inc.",
+      "url": "https://www.adzuna.com/land/ad/5989980767?se=zgLB67T88RGfLuwQO5t2CQ&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-20"
+    },
+    {
+      "company": "TechTu Business Solutions Inc",
+      "url": "https://www.adzuna.com/land/ad/5989970292?se=zgLB67T88RGfLuwQO5t2CQ&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-20"
+    },
+    {
+      "company": "Exl Neo Technologies",
+      "url": "https://www.adzuna.com/land/ad/5964787924?se=zgLB67T88RGfLuwQO5t2CQ&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-20"
+    },
+    {
+      "company": "Innosoul inc",
+      "url": "https://www.adzuna.com/land/ad/6004343590?se=zgLB67T88RGfLuwQO5t2CQ&utm_medium=api&utm_source=55569923&v=BBE8023F7E43B6CA6F7A47B35209B834DF072FCB",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-20"
     }
   ],
   "jobs": [
@@ -4064,12 +4089,13 @@
       "location": "Menlo Park, CA",
       "url": "https://www.metacareers.com/profile/job_details/2502850056895620/",
       "posted_date": "2026-08-07T23:38:52-07:00",
-      "comp": null,
+      "comp": "United States of America: $313,000/year to $379,000/year + bonus + equity + benefits",
       "tier": 1,
       "status": "active",
       "gone_date": null,
       "flags": [
-        "long-posted"
+        "long-posted",
+        "comp-manual"
       ],
       "first_seen": "2026-09-05",
       "role": "controls",
@@ -4839,7 +4865,7 @@
       "location": "Nashville, TN, United States",
       "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/348732",
       "posted_date": "2026-10-27",
-      "comp": null,
+      "comp": "Range in USD from: $169,800 to $355,400 per annum",
       "tier": 1,
       "status": "active",
       "gone_date": null,
@@ -5097,7 +5123,7 @@
       "location": "United States",
       "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/346380",
       "posted_date": "2026-10-02",
-      "comp": null,
+      "comp": "Range in USD from: $87,000 to $187,000 per annum",
       "tier": 1,
       "status": "active",
       "gone_date": null,
@@ -5197,7 +5223,7 @@
       "company": "TechTu Business Solutions Inc",
       "title": "Solutions Architect  Technical PM - Oracle Primavera Unifier",
       "location": "Pleasanton, Alameda County",
-      "url": "https://www.adzuna.com/land/ad/5989970292?se=CnJUMZD88RGyXvd8pZbabg&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
+      "url": "https://www.adzuna.com/land/ad/5989970292?se=zgLB67T88RGfLuwQO5t2CQ&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
       "posted_date": "2026-12-04T15:15:10Z",
       "comp": null,
       "tier": 1,
@@ -5282,7 +5308,7 @@
       "company": "Exl Neo Technologies",
       "title": "Oracle Unifier SME",
       "location": "US",
-      "url": "https://www.adzuna.com/land/ad/5964787924?se=CnJUMZD88RGyXvd8pZbabg&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
+      "url": "https://www.adzuna.com/land/ad/5964787924?se=zgLB67T88RGfLuwQO5t2CQ&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
       "posted_date": "2026-11-13T12:04:18Z",
       "comp": null,
       "tier": 1,
@@ -5794,7 +5820,7 @@
       "company": "Estuate Inc.",
       "title": "Oracle Primavera Unifier- Techno Functional Consultant",
       "location": "Highland Park, Dallas",
-      "url": "https://www.adzuna.com/land/ad/5989980767?se=CnJUMZD88RGyXvd8pZbabg&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
+      "url": "https://www.adzuna.com/land/ad/5989980767?se=zgLB67T88RGfLuwQO5t2CQ&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
       "posted_date": "2026-12-04T15:19:02Z",
       "comp": null,
       "tier": 1,
@@ -5881,7 +5907,7 @@
       "location": "Nashville, TN, United States",
       "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/349611",
       "posted_date": "2026-12-08",
-      "comp": null,
+      "comp": "Range in USD from: $91,000 to $209,500 per annum",
       "tier": 1,
       "status": "active",
       "gone_date": null,
@@ -5949,11 +5975,13 @@
       "location": "Bellevue, WA; Reston, VA; Menlo Park, CA",
       "url": "https://www.metacareers.com/profile/job_details/4276370712655722/",
       "posted_date": "2026-11-24T10:05:05-08:00",
-      "comp": null,
+      "comp": "United States of America: $313,000/year to $379,000/year + bonus + equity + benefits",
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [],
+      "flags": [
+        "comp-manual"
+      ],
       "first_seen": "2026-12-12",
       "role": "systems",
       "has_desc": true
@@ -6015,7 +6043,7 @@
       "company": "Innosoul inc",
       "title": "Infrastructure PM",
       "location": "Williams, Tulsa County",
-      "url": "https://www.adzuna.com/land/ad/6004343590?se=CnJUMZD88RGyXvd8pZbabg&utm_medium=api&utm_source=55569923&v=BBE8023F7E43B6CA6F7A47B35209B834DF072FCB",
+      "url": "https://www.adzuna.com/land/ad/6004343590?se=zgLB67T88RGfLuwQO5t2CQ&utm_medium=api&utm_source=55569923&v=BBE8023F7E43B6CA6F7A47B35209B834DF072FCB",
       "posted_date": "2026-12-14T19:51:23Z",
       "comp": null,
       "tier": 1,
@@ -6134,8 +6162,8 @@
       "company": "Bechtel",
       "title": "Field Welding Engineer - Night Shift",
       "location": "New Albany, Ohio, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=302464&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-12-18T06:21:26.778+0000",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=302463&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-12-18T06:21:26.791+0000",
       "comp": null,
       "tier": 1,
       "status": "active",
@@ -6278,6 +6306,302 @@
       "gone_date": null,
       "flags": [],
       "first_seen": "2026-12-19",
+      "role": "unclear",
+      "has_desc": true
+    },
+    {
+      "id": "bcb0e0da9f0dc8c2",
+      "kind": "direct",
+      "company": "Meta",
+      "title": "Area Project Controls Lead, Leased - Data Center Development",
+      "location": "Remote, US",
+      "url": "https://www.metacareers.com/profile/job_details/1440039554993527/",
+      "posted_date": "2026-11-16T21:51:19-08:00",
+      "comp": "United States of America: $272,000/year to $330,000/year + bonus + equity + benefits",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "comp-manual",
+        "new"
+      ],
+      "first_seen": "2026-12-20",
+      "role": "controls",
+      "has_desc": true
+    },
+    {
+      "id": "2af372a81f1b070f",
+      "kind": "direct",
+      "company": "Meta",
+      "title": "Design Project Lead, Data Center Design and Construction",
+      "location": "Denver, CO; Reston, VA; Menlo Park, CA; New York, NY; San Francisco, CA; Remote, US",
+      "url": "https://www.metacareers.com/profile/job_details/1672589297827250/",
+      "posted_date": "2026-11-09T07:35:38-08:00",
+      "comp": "United States of America: $170,000/year to $234,000/year + bonus + equity + benefits",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "comp-manual",
+        "new"
+      ],
+      "first_seen": "2026-12-20",
+      "role": "unclear",
+      "has_desc": true
+    },
+    {
+      "id": "2e5283a11f06c0e8",
+      "kind": "direct",
+      "company": "Meta",
+      "title": "Gigawatt Site Project Director, Data Centers",
+      "location": "Bowling Green, OH; New Albany, OH",
+      "url": "https://www.metacareers.com/profile/job_details/1413600470222789/",
+      "posted_date": "2026-10-06T10:14:59-07:00",
+      "comp": "United States of America: $360,000/year to $403,000/year + bonus + equity + benefits",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "comp-manual",
+        "new"
+      ],
+      "first_seen": "2026-12-20",
+      "role": "unclear",
+      "has_desc": true
+    },
+    {
+      "id": "12a6b179fb00c131",
+      "kind": "direct",
+      "company": "Meta",
+      "title": "MOFE Deployment",
+      "location": "Remote, US",
+      "url": "https://www.metacareers.com/profile/job_details/1766747367945068/",
+      "posted_date": "2026-10-22T15:10:15-07:00",
+      "comp": "United States of America: $272,000/year to $330,000/year + bonus + equity + benefits",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "comp-manual",
+        "new"
+      ],
+      "first_seen": "2026-12-20",
+      "role": "unclear",
+      "has_desc": true
+    },
+    {
+      "id": "bc248003095e3865",
+      "kind": "direct",
+      "company": "Meta",
+      "title": "Architect: Building, Site & Sustainability Engineering Team",
+      "location": "Menlo Park, CA",
+      "url": "https://www.metacareers.com/profile/job_details/2157719081820509/",
+      "posted_date": "2026-11-04T15:15:33-08:00",
+      "comp": "United States of America: $170,000/year to $234,000/year + bonus + equity + benefits",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "comp-manual",
+        "new"
+      ],
+      "first_seen": "2026-12-20",
+      "role": "unclear",
+      "has_desc": true
+    },
+    {
+      "id": "a9bcab05dc65753a",
+      "kind": "direct",
+      "company": "Meta",
+      "title": "Campus Construction Manager",
+      "location": "Rayville, LA",
+      "url": "https://www.metacareers.com/profile/job_details/1144873634774403/",
+      "posted_date": "2026-08-25T12:04:29-07:00",
+      "comp": "United States of America: $313,000/year to $379,000/year + bonus + equity + benefits",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "comp-manual",
+        "new",
+        "long-posted"
+      ],
+      "first_seen": "2026-12-20",
+      "role": "field",
+      "has_desc": true
+    },
+    {
+      "id": "d90cf37c040e3065",
+      "kind": "direct",
+      "company": "Meta",
+      "title": "Area Project Controls Manager, Data Center Construction",
+      "location": "Rayville, LA; Menlo Park, CA",
+      "url": "https://www.metacareers.com/profile/job_details/28014079301609056/",
+      "posted_date": "2026-08-27T06:12:26-07:00",
+      "comp": "United States of America: $272,000/year to $330,000/year + bonus + equity + benefits",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "comp-manual",
+        "new",
+        "long-posted"
+      ],
+      "first_seen": "2026-12-20",
+      "role": "controls",
+      "has_desc": true
+    },
+    {
+      "id": "99ac9c02b9d4bc42",
+      "kind": "direct",
+      "company": "Meta",
+      "title": "Area Project Controls Lead, Mega Campus",
+      "location": "Rayville, LA; Bowling Green, OH; Miami, Florida; Remote, US",
+      "url": "https://www.metacareers.com/profile/job_details/968590792368057/",
+      "posted_date": "2026-04-10T09:34:46-07:00",
+      "comp": "United States of America: $272,000/year to $330,000/year + bonus + equity + benefits",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "comp-manual",
+        "new",
+        "long-posted"
+      ],
+      "first_seen": "2026-12-20",
+      "role": "controls",
+      "has_desc": true
+    },
+    {
+      "id": "0eca283422d8abcd",
+      "kind": "direct",
+      "company": "Oracle",
+      "title": "Lead Principal Data Center Cost Manager",
+      "location": "United States",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/346954",
+      "posted_date": "2026-12-07",
+      "comp": "Range in USD from: $126,200 to $264,100 per annum",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-12-20",
+      "role": "controls",
+      "has_desc": true
+    },
+    {
+      "id": "12e67aa9e1313afe",
+      "kind": "direct",
+      "company": "Oracle",
+      "title": "Sr Principal Technical Program Manager — Audit & Research Program Management (Nashville, TN)",
+      "location": "Nashville, TN, United States",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/348966",
+      "posted_date": "2026-12-08",
+      "comp": "Range in USD from: $116,600 to $264,100 per annum",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-12-20",
+      "role": "unclear",
+      "has_desc": true
+    },
+    {
+      "id": "8bf9097d35ca8883",
+      "kind": "direct",
+      "company": "Oracle",
+      "title": "Principal Technical Program Manager — Research & Special Projects (Nashville, TN)",
+      "location": "Nashville, TN, United States",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/353116",
+      "posted_date": "2026-12-08",
+      "comp": "Range in USD from: $91,000 to $209,500 per annum",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-12-20",
+      "role": "unclear",
+      "has_desc": true
+    },
+    {
+      "id": "3ce4d95ab5257df4",
+      "kind": "direct",
+      "company": "Oracle",
+      "title": "Lead Implementation ERP Consultant - NetSuite Construction & Energy",
+      "location": "United States",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/351361",
+      "posted_date": "2026-11-24",
+      "comp": "Range in CAD from: $107,800 to $157,800 per annum",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-12-20",
+      "role": "unclear",
+      "has_desc": true
+    },
+    {
+      "id": "2ed2aed7f538a366",
+      "kind": "direct",
+      "company": "Oracle",
+      "title": "Principal Construction Cost Manager, Estimating",
+      "location": "NM, United States",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/350032",
+      "posted_date": "2026-11-09",
+      "comp": "Range in USD from: $102,300 to $209,500 per annum",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-12-20",
+      "role": "controls",
+      "has_desc": true
+    },
+    {
+      "id": "fe32fed257ac4d7e",
+      "kind": "direct",
+      "company": "Hill International",
+      "title": "Project Coordinator",
+      "location": "Phoenix, AZ, United States",
+      "url": "https://hcib.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/17165",
+      "posted_date": "2026-12-17",
+      "comp": null,
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-12-20",
+      "role": "unclear",
+      "has_desc": true
+    },
+    {
+      "id": "bb8eceecb9556772",
+      "kind": "direct",
+      "company": "Hill International",
+      "title": "Operational Excellence (PMO) Department Manager",
+      "location": "United States",
+      "url": "https://hcib.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/16760",
+      "posted_date": "2026-10-22",
+      "comp": null,
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-12-20",
       "role": "unclear",
       "has_desc": true
     },
