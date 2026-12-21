@@ -1,11 +1,7 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "new_window_days": 7,
-  "warnings": [
-    "workday:Mass General Brigham: fetch failing (11 runs)",
-    "workday:Cleveland Clinic: fetch failing (11 runs)",
-    "workday:AtkinsRéalis: fetch failing (19 runs)"
-  ],
+  "warnings": [],
   "roster": [
     {
       "name": "Meta",
@@ -3780,6 +3776,55 @@
       "note": "unknown employer — find direct posting, propose tier",
       "source": "adzuna",
       "first_seen": "2026-12-20"
+    },
+    {
+      "company": "Estuate Inc.",
+      "url": "https://www.adzuna.com/land/ad/5989980767?se=DlUPJXz98RG7LsmN9Mym0Q&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "company": "TechTu Business Solutions Inc",
+      "url": "https://www.adzuna.com/land/ad/5989970292?se=DlUPJXz98RG7LsmN9Mym0Q&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "company": "Exl Neo Technologies",
+      "url": "https://www.adzuna.com/land/ad/5964787924?se=DlUPJXz98RG7LsmN9Mym0Q&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "company": "Innosoul inc",
+      "url": "https://www.adzuna.com/land/ad/6004343590?se=DlUPJXz98RG7LsmN9Mym0Q&utm_medium=api&utm_source=55569923&v=BBE8023F7E43B6CA6F7A47B35209B834DF072FCB",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "company": "Leidos",
+      "url": "https://www.adzuna.com/land/ad/6015880829?se=DlUPJXz98RG7LsmN9Mym0Q&utm_medium=api&utm_source=55569923&v=1D02D3EDE85EB936BB4C6EA4D2C48D6F77C2D1C4",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "company": "Metropolitan Transportation Authority",
+      "url": "https://www.adzuna.com/land/ad/5936496971?se=DlUPJXz98RG7LsmN9Mym0Q&utm_medium=api&utm_source=55569923&v=71426BFC31F42817863F7D2C6512DA38C1CE82E4",
+      "note": "roster company not yet fingerprinted — verify ATS endpoint",
+      "source": "adzuna",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "company": "The Employee Connect",
+      "url": "https://www.adzuna.com/land/ad/6016023315?se=JKzdJXz98RGwR-gctU1baw&utm_medium=api&utm_source=55569923&v=081E90B75ED835600C7EC7C2F5C7A77B3A578ABA",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-21"
     }
   ],
   "jobs": [
@@ -3830,6 +3875,25 @@
       "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=294763&jobPipeline=PhenomCareerSite",
       "posted_date": "2026-06-29T11:16:32.799+0000",
       "comp": "Salary Range: $105,000- $160,200 annually (salary range is based on market data;",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "long-posted"
+      ],
+      "first_seen": "2026-07-17",
+      "role": "field",
+      "has_desc": true
+    },
+    {
+      "id": "e90f20f280d14e0a",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "Instrument Field Engineer",
+      "location": "Lake Charles, Louisiana, United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=302488&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-12-19T01:27:56.808+0000",
+      "comp": null,
       "tier": 1,
       "status": "active",
       "gone_date": null,
@@ -3900,7 +3964,7 @@
       "title": "Project Controls Specialist",
       "location": "Los Angeles, California",
       "url": "https://stvinc.wd5.myworkdayjobs.com/en-US/stv/job/Los-Angeles-California/Project-Controls-Manager_JR5055",
-      "posted_date": "Posted 30 Days Ago",
+      "posted_date": "Posted 30+ Days Ago",
       "comp": "$91,976.90 - $105,116.46",
       "tier": 1,
       "status": "active",
@@ -4221,7 +4285,9 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [],
+      "flags": [
+        "long-posted"
+      ],
       "first_seen": "2026-09-22",
       "role": "field",
       "has_desc": true
@@ -4454,7 +4520,7 @@
       "title": "Scheduler",
       "location": "Fairfax, Virginia",
       "url": "https://stvinc.wd5.myworkdayjobs.com/en-US/stv/job/Fairfax-Virginia/Scheduler_JR6369",
-      "posted_date": "Posted 30 Days Ago",
+      "posted_date": "Posted 30+ Days Ago",
       "comp": "$102,094.36 - $116,679.27",
       "tier": 1,
       "status": "active",
@@ -4796,7 +4862,7 @@
       "title": "Project Controls Specialist",
       "location": "Philadelphia, Pennsylvania",
       "url": "https://stvinc.wd5.myworkdayjobs.com/en-US/stv/job/Philadelphia-Pennsylvania/Project-Controls-Specialist_JR6021-1",
-      "posted_date": "Posted 30 Days Ago",
+      "posted_date": "Posted 30+ Days Ago",
       "comp": "$75,656.68 - $86,464.77",
       "tier": 1,
       "status": "active",
@@ -5104,7 +5170,7 @@
       "company": "Metropolitan Transportation Authority",
       "title": "Unifier-Advanced Software Engineer",
       "location": "New York City, New York",
-      "url": "https://www.adzuna.com/land/ad/5936496971?se=NPl5eI758RGItqoletWahQ&utm_medium=api&utm_source=55569923&v=71426BFC31F42817863F7D2C6512DA38C1CE82E4",
+      "url": "https://www.adzuna.com/land/ad/5936496971?se=DlUPJXz98RG7LsmN9Mym0Q&utm_medium=api&utm_source=55569923&v=71426BFC31F42817863F7D2C6512DA38C1CE82E4",
       "posted_date": "2026-10-21T04:51:20Z",
       "comp": "$140,828 - $166,223",
       "tier": 1,
@@ -5190,7 +5256,7 @@
       "title": "Senior Project Controls Manager - Aviation",
       "location": "North Central Avenue, Phoenix, Arizona",
       "url": "https://stvinc.wd5.myworkdayjobs.com/en-US/stv/job/North-Central-Avenue-Phoenix-Arizona/Senior-Project-Controls-Manager---Aviation_JR6367",
-      "posted_date": "Posted 30 Days Ago",
+      "posted_date": "Posted 30+ Days Ago",
       "comp": "$162,010.86 - $185,155.27",
       "tier": 1,
       "status": "active",
@@ -5223,7 +5289,7 @@
       "company": "TechTu Business Solutions Inc",
       "title": "Solutions Architect  Technical PM - Oracle Primavera Unifier",
       "location": "Pleasanton, Alameda County",
-      "url": "https://www.adzuna.com/land/ad/5989970292?se=zgLB67T88RGfLuwQO5t2CQ&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
+      "url": "https://www.adzuna.com/land/ad/5989970292?se=DlUPJXz98RG7LsmN9Mym0Q&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
       "posted_date": "2026-12-04T15:15:10Z",
       "comp": null,
       "tier": 1,
@@ -5308,7 +5374,7 @@
       "company": "Exl Neo Technologies",
       "title": "Oracle Unifier SME",
       "location": "US",
-      "url": "https://www.adzuna.com/land/ad/5964787924?se=zgLB67T88RGfLuwQO5t2CQ&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
+      "url": "https://www.adzuna.com/land/ad/5964787924?se=DlUPJXz98RG7LsmN9Mym0Q&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
       "posted_date": "2026-11-13T12:04:18Z",
       "comp": null,
       "tier": 1,
@@ -5702,7 +5768,7 @@
       "title": "Change Manager",
       "location": "US-NY-Brooklyn",
       "url": "https://consertus.wd501.myworkdayjobs.com/en-US/consertuscareers/job/US-NY-Brooklyn/Change-Manager_JR1751",
-      "posted_date": "Posted 19 Days Ago",
+      "posted_date": "Posted 20 Days Ago",
       "comp": "Compensation Range: $160,000 - $190,000 annually, based on experience and qualifications",
       "tier": 1,
       "status": "active",
@@ -5820,7 +5886,7 @@
       "company": "Estuate Inc.",
       "title": "Oracle Primavera Unifier- Techno Functional Consultant",
       "location": "Highland Park, Dallas",
-      "url": "https://www.adzuna.com/land/ad/5989980767?se=zgLB67T88RGfLuwQO5t2CQ&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
+      "url": "https://www.adzuna.com/land/ad/5989980767?se=DlUPJXz98RG7LsmN9Mym0Q&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
       "posted_date": "2026-12-04T15:19:02Z",
       "comp": null,
       "tier": 1,
@@ -5872,7 +5938,7 @@
       "title": "Senior Project Controls Specialist",
       "location": "Vermont Avenue, Washington, District of Columbia",
       "url": "https://stvinc.wd5.myworkdayjobs.com/en-US/stv/job/Vermont-Avenue-Washington-District-of-Columbia/Senior-Project-Controls-Specialist_JR5675",
-      "posted_date": "Posted 16 Days Ago",
+      "posted_date": "Posted 17 Days Ago",
       "comp": "$128,067.17 - $146,362.48",
       "tier": 1,
       "status": "active",
@@ -5889,7 +5955,7 @@
       "title": "Senior Cost Engineering Specialist",
       "location": "Fairfax, Virginia",
       "url": "https://stvinc.wd5.myworkdayjobs.com/en-US/stv/job/Fairfax-Virginia/Senior-Cost-Engineering-Specialist_JR6621",
-      "posted_date": "Posted 16 Days Ago",
+      "posted_date": "Posted 17 Days Ago",
       "comp": "$114,345.69 - $130,680.78",
       "tier": 1,
       "status": "active",
@@ -5956,8 +6022,8 @@
       "company": "Leidos",
       "title": "P6/Unifier Project Scheduler",
       "location": "Glendale, Denver",
-      "url": "https://www.adzuna.com/land/ad/5997859859?se=3CUE7D368RGkgt5bF6Pdcg&utm_medium=api&utm_source=55569923&v=64130AC8C29D09A49313189F595FC7CCBADD921F",
-      "posted_date": "2026-12-10T08:16:10Z",
+      "url": "https://www.adzuna.com/land/ad/6015880829?se=DlUPJXz98RG7LsmN9Mym0Q&utm_medium=api&utm_source=55569923&v=1D02D3EDE85EB936BB4C6EA4D2C48D6F77C2D1C4",
+      "posted_date": "2026-12-21T08:22:35Z",
       "comp": null,
       "tier": 1,
       "status": "active",
@@ -5993,7 +6059,7 @@
       "title": "PMIS Specialist",
       "location": "Montgomery Street, San Francisco, California",
       "url": "https://stvinc.wd5.myworkdayjobs.com/en-US/stv/job/Montgomery-Street-San-Francisco-California/PMIS-Specialist_JR6638",
-      "posted_date": "Posted 10 Days Ago",
+      "posted_date": "Posted 11 Days Ago",
       "comp": "$124,288.79 - $142,044.33",
       "tier": 1,
       "status": "active",
@@ -6043,7 +6109,7 @@
       "company": "Innosoul inc",
       "title": "Infrastructure PM",
       "location": "Williams, Tulsa County",
-      "url": "https://www.adzuna.com/land/ad/6004343590?se=zgLB67T88RGfLuwQO5t2CQ&utm_medium=api&utm_source=55569923&v=BBE8023F7E43B6CA6F7A47B35209B834DF072FCB",
+      "url": "https://www.adzuna.com/land/ad/6004343590?se=DlUPJXz98RG7LsmN9Mym0Q&utm_medium=api&utm_source=55569923&v=BBE8023F7E43B6CA6F7A47B35209B834DF072FCB",
       "posted_date": "2026-12-14T19:51:23Z",
       "comp": null,
       "tier": 1,
@@ -6061,7 +6127,7 @@
       "title": "PMIS Specialist",
       "location": "Remote Location",
       "url": "https://stvinc.wd5.myworkdayjobs.com/en-US/stv/job/Remote-Location/PMIS-Specialist_JR6586",
-      "posted_date": "Posted 13 Days Ago",
+      "posted_date": "Posted 14 Days Ago",
       "comp": "$83,978.91 - $95,975.90",
       "tier": 1,
       "status": "active",
@@ -6078,7 +6144,7 @@
       "title": "Mid-Level Integration/Software Developer",
       "location": "CO-Remote",
       "url": "https://consertus.wd501.myworkdayjobs.com/en-US/consertuscareers/job/CO-Remote/Mid-Level-Integration-Software-Developer_JR1790",
-      "posted_date": "Posted 4 Days Ago",
+      "posted_date": "Posted 5 Days Ago",
       "comp": "compensation range $120,000 - $150,000",
       "tier": 1,
       "status": "active",
@@ -6145,8 +6211,8 @@
       "company": "The Employee Connect",
       "title": "Energy Supply Software Configuration Analyst",
       "location": "Jackson, Jackson County",
-      "url": "https://www.adzuna.com/land/ad/6008535004?se=YNel7D368RGwbfPcJFaBzw&utm_medium=api&utm_source=55569923&v=9757422BB32EFC54BB493E00022EB9BAF0A8CE1F",
-      "posted_date": "2026-12-17T11:07:18Z",
+      "url": "https://www.adzuna.com/land/ad/6016023315?se=JKzdJXz98RGwR-gctU1baw&utm_medium=api&utm_source=55569923&v=081E90B75ED835600C7EC7C2F5C7A77B3A578ABA",
+      "posted_date": "2026-12-21T11:22:06Z",
       "comp": null,
       "tier": 1,
       "status": "active",
@@ -6162,8 +6228,8 @@
       "company": "Bechtel",
       "title": "Field Welding Engineer - Night Shift",
       "location": "New Albany, Ohio, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=302463&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-12-18T06:21:26.791+0000",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=302464&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-12-18T06:21:26.778+0000",
       "comp": null,
       "tier": 1,
       "status": "active",
@@ -6322,8 +6388,7 @@
       "status": "active",
       "gone_date": null,
       "flags": [
-        "comp-manual",
-        "new"
+        "comp-manual"
       ],
       "first_seen": "2026-12-20",
       "role": "controls",
@@ -6342,8 +6407,7 @@
       "status": "active",
       "gone_date": null,
       "flags": [
-        "comp-manual",
-        "new"
+        "comp-manual"
       ],
       "first_seen": "2026-12-20",
       "role": "unclear",
@@ -6362,8 +6426,7 @@
       "status": "active",
       "gone_date": null,
       "flags": [
-        "comp-manual",
-        "new"
+        "comp-manual"
       ],
       "first_seen": "2026-12-20",
       "role": "unclear",
@@ -6382,8 +6445,7 @@
       "status": "active",
       "gone_date": null,
       "flags": [
-        "comp-manual",
-        "new"
+        "comp-manual"
       ],
       "first_seen": "2026-12-20",
       "role": "unclear",
@@ -6402,8 +6464,7 @@
       "status": "active",
       "gone_date": null,
       "flags": [
-        "comp-manual",
-        "new"
+        "comp-manual"
       ],
       "first_seen": "2026-12-20",
       "role": "unclear",
@@ -6423,7 +6484,6 @@
       "gone_date": null,
       "flags": [
         "comp-manual",
-        "new",
         "long-posted"
       ],
       "first_seen": "2026-12-20",
@@ -6444,28 +6504,6 @@
       "gone_date": null,
       "flags": [
         "comp-manual",
-        "new",
-        "long-posted"
-      ],
-      "first_seen": "2026-12-20",
-      "role": "controls",
-      "has_desc": true
-    },
-    {
-      "id": "99ac9c02b9d4bc42",
-      "kind": "direct",
-      "company": "Meta",
-      "title": "Area Project Controls Lead, Mega Campus",
-      "location": "Rayville, LA; Bowling Green, OH; Miami, Florida; Remote, US",
-      "url": "https://www.metacareers.com/profile/job_details/968590792368057/",
-      "posted_date": "2026-04-10T09:34:46-07:00",
-      "comp": "United States of America: $272,000/year to $330,000/year + bonus + equity + benefits",
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [
-        "comp-manual",
-        "new",
         "long-posted"
       ],
       "first_seen": "2026-12-20",
@@ -6484,9 +6522,7 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "first_seen": "2026-12-20",
       "role": "controls",
       "has_desc": true
@@ -6503,9 +6539,7 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "first_seen": "2026-12-20",
       "role": "unclear",
       "has_desc": true
@@ -6522,9 +6556,7 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "first_seen": "2026-12-20",
       "role": "unclear",
       "has_desc": true
@@ -6541,9 +6573,7 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "first_seen": "2026-12-20",
       "role": "unclear",
       "has_desc": true
@@ -6560,9 +6590,7 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "first_seen": "2026-12-20",
       "role": "controls",
       "has_desc": true
@@ -6579,9 +6607,7 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "first_seen": "2026-12-20",
       "role": "unclear",
       "has_desc": true
@@ -6598,11 +6624,30 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "first_seen": "2026-12-20",
       "role": "unclear",
+      "has_desc": true
+    },
+    {
+      "id": "439edf9bd608dead",
+      "kind": "direct",
+      "company": "Meta",
+      "title": "Area Project Controls Lead, Mega Campus",
+      "location": "Rayville, LA; Bowling Green, OH; Miami, Florida",
+      "url": "https://www.metacareers.com/profile/job_details/968590792368057/",
+      "posted_date": "2026-04-10T09:34:46-07:00",
+      "comp": "United States of America: $272,000/year to $330,000/year + bonus + equity + benefits",
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "comp-manual",
+        "new",
+        "long-posted"
+      ],
+      "first_seen": "2026-12-21",
+      "role": "controls",
       "has_desc": true
     },
     {
@@ -6752,24 +6797,6 @@
       "status": "gone",
       "gone_date": "2026-08-22",
       "flags": [],
-      "first_seen": "2026-07-17",
-      "role": "field"
-    },
-    {
-      "id": "e90f20f280d14e0a",
-      "kind": "direct",
-      "company": "Bechtel",
-      "title": "Instrument Field Engineer",
-      "location": "Lake Charles, Louisiana, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=296185&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-06-24T12:21:21.256+0000",
-      "comp": null,
-      "tier": 1,
-      "status": "gone",
-      "gone_date": "2026-12-03",
-      "flags": [
-        "long-posted"
-      ],
       "first_seen": "2026-07-17",
       "role": "field"
     },
