@@ -3455,5 +3455,54 @@
     "note": "unknown employer — find direct posting, propose tier",
     "source": "adzuna",
     "first_seen": "2026-12-21"
+  },
+  {
+    "company": "Oracle",
+    "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/346682",
+    "note": "employer's own search matched 'unifier' but posting text unavailable — verify: Data Center Integrated Planning & Scheduling",
+    "source": "oracle_orc:Oracle",
+    "first_seen": "2026-12-22"
+  },
+  {
+    "company": "Estuate Inc.",
+    "url": "https://www.adzuna.com/land/ad/5989980767?se=GgKt7zH-8RGwR-gctU1baw&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
+    "note": "unknown employer — find direct posting, propose tier",
+    "source": "adzuna",
+    "first_seen": "2026-12-22"
+  },
+  {
+    "company": "TechTu Business Solutions Inc",
+    "url": "https://www.adzuna.com/land/ad/5989970292?se=GgKt7zH-8RGwR-gctU1baw&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
+    "note": "unknown employer — find direct posting, propose tier",
+    "source": "adzuna",
+    "first_seen": "2026-12-22"
+  },
+  {
+    "company": "Exl Neo Technologies",
+    "url": "https://www.adzuna.com/land/ad/5964787924?se=GgKt7zH-8RGwR-gctU1baw&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
+    "note": "unknown employer — find direct posting, propose tier",
+    "source": "adzuna",
+    "first_seen": "2026-12-22"
+  },
+  {
+    "company": "Innosoul inc",
+    "url": "https://www.adzuna.com/land/ad/6004343590?se=GgKt7zH-8RGwR-gctU1baw&utm_medium=api&utm_source=55569923&v=BBE8023F7E43B6CA6F7A47B35209B834DF072FCB",
+    "note": "unknown employer — find direct posting, propose tier",
+    "source": "adzuna",
+    "first_seen": "2026-12-22"
+  },
+  {
+    "company": "Leidos",
+    "url": "https://www.adzuna.com/land/ad/6015880829?se=GgKt7zH-8RGwR-gctU1baw&utm_medium=api&utm_source=55569923&v=1D02D3EDE85EB936BB4C6EA4D2C48D6F77C2D1C4",
+    "note": "unknown employer — find direct posting, propose tier",
+    "source": "adzuna",
+    "first_seen": "2026-12-22"
+  },
+  {
+    "company": "Veracity Ventures Inc.",
+    "url": "https://www.adzuna.com/land/ad/6010569413?se=mHa38jH-8RGwR-gctU1baw&utm_medium=api&utm_source=55569923&v=342A7B78F632914262C61425384F063A3DB78D65",
+    "note": "unknown employer — find direct posting, propose tier",
+    "source": "adzuna",
+    "first_seen": "2026-12-22"
   }
 ]

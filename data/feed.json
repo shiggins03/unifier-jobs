@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "new_window_days": 7,
   "warnings": [],
   "roster": [
@@ -3825,6 +3825,55 @@
       "note": "unknown employer — find direct posting, propose tier",
       "source": "adzuna",
       "first_seen": "2026-12-21"
+    },
+    {
+      "company": "Oracle",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/346682",
+      "note": "employer's own search matched 'unifier' but posting text unavailable — verify: Data Center Integrated Planning & Scheduling",
+      "source": "oracle_orc:Oracle",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "company": "Estuate Inc.",
+      "url": "https://www.adzuna.com/land/ad/5989980767?se=GgKt7zH-8RGwR-gctU1baw&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "company": "TechTu Business Solutions Inc",
+      "url": "https://www.adzuna.com/land/ad/5989970292?se=GgKt7zH-8RGwR-gctU1baw&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "company": "Exl Neo Technologies",
+      "url": "https://www.adzuna.com/land/ad/5964787924?se=GgKt7zH-8RGwR-gctU1baw&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "company": "Innosoul inc",
+      "url": "https://www.adzuna.com/land/ad/6004343590?se=GgKt7zH-8RGwR-gctU1baw&utm_medium=api&utm_source=55569923&v=BBE8023F7E43B6CA6F7A47B35209B834DF072FCB",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "company": "Leidos",
+      "url": "https://www.adzuna.com/land/ad/6015880829?se=GgKt7zH-8RGwR-gctU1baw&utm_medium=api&utm_source=55569923&v=1D02D3EDE85EB936BB4C6EA4D2C48D6F77C2D1C4",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "company": "Veracity Ventures Inc.",
+      "url": "https://www.adzuna.com/land/ad/6010569413?se=mHa38jH-8RGwR-gctU1baw&utm_medium=api&utm_source=55569923&v=342A7B78F632914262C61425384F063A3DB78D65",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-22"
     }
   ],
   "jobs": [
@@ -4912,7 +4961,7 @@
       "company": "Veracity Ventures Inc.",
       "title": "Energy Supply Software Configuration Analyst",
       "location": "Detroit, Wayne County",
-      "url": "https://www.adzuna.com/land/ad/6010569413?se=0oUOrsT78RGDYYfaVJH30w&utm_medium=api&utm_source=55569923&v=342A7B78F632914262C61425384F063A3DB78D65",
+      "url": "https://www.adzuna.com/land/ad/6010569413?se=mHa38jH-8RGwR-gctU1baw&utm_medium=api&utm_source=55569923&v=342A7B78F632914262C61425384F063A3DB78D65",
       "posted_date": "2026-12-18T23:13:06Z",
       "comp": null,
       "tier": 1,
@@ -5120,6 +5169,7 @@
       "status": "active",
       "gone_date": null,
       "flags": [
+        "long-posted",
         "reposted"
       ],
       "first_seen": "2026-10-27",
@@ -5289,7 +5339,7 @@
       "company": "TechTu Business Solutions Inc",
       "title": "Solutions Architect  Technical PM - Oracle Primavera Unifier",
       "location": "Pleasanton, Alameda County",
-      "url": "https://www.adzuna.com/land/ad/5989970292?se=DlUPJXz98RG7LsmN9Mym0Q&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
+      "url": "https://www.adzuna.com/land/ad/5989970292?se=GgKt7zH-8RGwR-gctU1baw&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
       "posted_date": "2026-12-04T15:15:10Z",
       "comp": null,
       "tier": 1,
@@ -5374,7 +5424,7 @@
       "company": "Exl Neo Technologies",
       "title": "Oracle Unifier SME",
       "location": "US",
-      "url": "https://www.adzuna.com/land/ad/5964787924?se=DlUPJXz98RG7LsmN9Mym0Q&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
+      "url": "https://www.adzuna.com/land/ad/5964787924?se=GgKt7zH-8RGwR-gctU1baw&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
       "posted_date": "2026-11-13T12:04:18Z",
       "comp": null,
       "tier": 1,
@@ -5768,7 +5818,7 @@
       "title": "Change Manager",
       "location": "US-NY-Brooklyn",
       "url": "https://consertus.wd501.myworkdayjobs.com/en-US/consertuscareers/job/US-NY-Brooklyn/Change-Manager_JR1751",
-      "posted_date": "Posted 20 Days Ago",
+      "posted_date": "Posted 21 Days Ago",
       "comp": "Compensation Range: $160,000 - $190,000 annually, based on experience and qualifications",
       "tier": 1,
       "status": "active",
@@ -5886,7 +5936,7 @@
       "company": "Estuate Inc.",
       "title": "Oracle Primavera Unifier- Techno Functional Consultant",
       "location": "Highland Park, Dallas",
-      "url": "https://www.adzuna.com/land/ad/5989980767?se=DlUPJXz98RG7LsmN9Mym0Q&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
+      "url": "https://www.adzuna.com/land/ad/5989980767?se=GgKt7zH-8RGwR-gctU1baw&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
       "posted_date": "2026-12-04T15:19:02Z",
       "comp": null,
       "tier": 1,
@@ -6022,7 +6072,7 @@
       "company": "Leidos",
       "title": "P6/Unifier Project Scheduler",
       "location": "Glendale, Denver",
-      "url": "https://www.adzuna.com/land/ad/6015880829?se=DlUPJXz98RG7LsmN9Mym0Q&utm_medium=api&utm_source=55569923&v=1D02D3EDE85EB936BB4C6EA4D2C48D6F77C2D1C4",
+      "url": "https://www.adzuna.com/land/ad/6015880829?se=GgKt7zH-8RGwR-gctU1baw&utm_medium=api&utm_source=55569923&v=1D02D3EDE85EB936BB4C6EA4D2C48D6F77C2D1C4",
       "posted_date": "2026-12-21T08:22:35Z",
       "comp": null,
       "tier": 1,
@@ -6109,7 +6159,7 @@
       "company": "Innosoul inc",
       "title": "Infrastructure PM",
       "location": "Williams, Tulsa County",
-      "url": "https://www.adzuna.com/land/ad/6004343590?se=DlUPJXz98RG7LsmN9Mym0Q&utm_medium=api&utm_source=55569923&v=BBE8023F7E43B6CA6F7A47B35209B834DF072FCB",
+      "url": "https://www.adzuna.com/land/ad/6004343590?se=GgKt7zH-8RGwR-gctU1baw&utm_medium=api&utm_source=55569923&v=BBE8023F7E43B6CA6F7A47B35209B834DF072FCB",
       "posted_date": "2026-12-14T19:51:23Z",
       "comp": null,
       "tier": 1,
@@ -6144,7 +6194,7 @@
       "title": "Mid-Level Integration/Software Developer",
       "location": "CO-Remote",
       "url": "https://consertus.wd501.myworkdayjobs.com/en-US/consertuscareers/job/CO-Remote/Mid-Level-Integration-Software-Developer_JR1790",
-      "posted_date": "Posted 5 Days Ago",
+      "posted_date": "Posted 6 Days Ago",
       "comp": "compensation range $120,000 - $150,000",
       "tier": 1,
       "status": "active",
@@ -6643,11 +6693,48 @@
       "gone_date": null,
       "flags": [
         "comp-manual",
-        "new",
         "long-posted"
       ],
       "first_seen": "2026-12-21",
       "role": "controls",
+      "has_desc": true
+    },
+    {
+      "id": "e0c795df37d15500",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "Field Welding Engineer - Night Shift",
+      "location": "Lake Charles, Louisiana, United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=302494&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-12-21T15:33:08.878+0000",
+      "comp": null,
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-12-22",
+      "role": "field",
+      "has_desc": true
+    },
+    {
+      "id": "a47d04dcba986f21",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "Controls System Designer - FAB 62",
+      "location": "Chandler, Arizona, United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=301805&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-12-03T14:17:14.077+0000",
+      "comp": null,
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-12-22",
+      "role": "unclear",
       "has_desc": true
     },
     {
