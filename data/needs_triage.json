@@ -3504,5 +3504,12 @@
     "note": "unknown employer — find direct posting, propose tier",
     "source": "adzuna",
     "first_seen": "2026-12-22"
+  },
+  {
+    "company": "Meta",
+    "url": "https://www.metacareers.com/profile/job_details/4503480619943127/",
+    "note": "employer's own search matched 'unifier' but posting text unavailable — verify: Software Engineer",
+    "source": "meta_graphql:Meta",
+    "first_seen": "2026-12-23"
   }
 ]

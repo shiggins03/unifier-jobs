@@ -1,7 +1,10 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "new_window_days": 7,
-  "warnings": [],
+  "warnings": [
+    "workday:Accenture: fetch failing (3 runs)",
+    "workday:PwC: fetch failing (3 runs)"
+  ],
   "roster": [
     {
       "name": "Meta",
@@ -3874,6 +3877,13 @@
       "note": "unknown employer — find direct posting, propose tier",
       "source": "adzuna",
       "first_seen": "2026-12-22"
+    },
+    {
+      "company": "Meta",
+      "url": "https://www.metacareers.com/profile/job_details/4503480619943127/",
+      "note": "employer's own search matched 'unifier' but posting text unavailable — verify: Software Engineer",
+      "source": "meta_graphql:Meta",
+      "first_seen": "2026-12-23"
     }
   ],
   "jobs": [
@@ -3961,23 +3971,6 @@
       "location": "Lake Charles, Louisiana, United States",
       "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=301442&jobPipeline=PhenomCareerSite",
       "posted_date": "2026-11-18T19:01:46.569+0000",
-      "comp": null,
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-07-17",
-      "role": "field",
-      "has_desc": true
-    },
-    {
-      "id": "b5ce6adecc757d68",
-      "kind": "direct",
-      "company": "Bechtel",
-      "title": "Piping Superintendent",
-      "location": "Lake Charles, Louisiana, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=301463&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-11-20T15:17:51.396+0000",
       "comp": null,
       "tier": 1,
       "status": "active",
@@ -4534,8 +4527,8 @@
       "company": "Bechtel",
       "title": "E&I Superintendent",
       "location": "Lake Charles, Louisiana, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=300323&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-10-13T22:11:25.308+0000",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=301049&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-11-13T15:12:01.589+0000",
       "comp": null,
       "tier": 1,
       "status": "active",
@@ -5625,23 +5618,6 @@
       "has_desc": true
     },
     {
-      "id": "afad79c62ee7df00",
-      "kind": "direct",
-      "company": "Bechtel",
-      "title": "Field Engineer - Civil",
-      "location": "Lake Charles, Louisiana, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=301521&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-11-23T13:31:25.357+0000",
-      "comp": null,
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-11-23",
-      "role": "field",
-      "has_desc": true
-    },
-    {
       "id": "d7cabdbaab3924ef",
       "kind": "direct",
       "company": "Luster National",
@@ -6646,23 +6622,6 @@
       "has_desc": true
     },
     {
-      "id": "fe32fed257ac4d7e",
-      "kind": "direct",
-      "company": "Hill International",
-      "title": "Project Coordinator",
-      "location": "Phoenix, AZ, United States",
-      "url": "https://hcib.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/17165",
-      "posted_date": "2026-12-17",
-      "comp": null,
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [],
-      "first_seen": "2026-12-20",
-      "role": "unclear",
-      "has_desc": true
-    },
-    {
       "id": "bb8eceecb9556772",
       "kind": "direct",
       "company": "Hill International",
@@ -6711,9 +6670,7 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "first_seen": "2026-12-22",
       "role": "field",
       "has_desc": true
@@ -6730,10 +6687,27 @@
       "tier": 1,
       "status": "active",
       "gone_date": null,
+      "flags": [],
+      "first_seen": "2026-12-22",
+      "role": "unclear",
+      "has_desc": true
+    },
+    {
+      "id": "794abeac94741144",
+      "kind": "direct",
+      "company": "Meta",
+      "title": "MOFE Deployment",
+      "location": "Menlo Park, CA",
+      "url": "https://www.metacareers.com/profile/job_details/1713521230163666/",
+      "posted_date": "2026-10-22T15:05:22-07:00",
+      "comp": null,
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
       "flags": [
         "new"
       ],
-      "first_seen": "2026-12-22",
+      "first_seen": "2026-12-23",
       "role": "unclear",
       "has_desc": true
     },
@@ -6883,6 +6857,22 @@
       "tier": 1,
       "status": "gone",
       "gone_date": "2026-08-22",
+      "flags": [],
+      "first_seen": "2026-07-17",
+      "role": "field"
+    },
+    {
+      "id": "b5ce6adecc757d68",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "Piping Superintendent",
+      "location": "Lake Charles, Louisiana, United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=301463&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-11-20T15:17:51.396+0000",
+      "comp": null,
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-23",
       "flags": [],
       "first_seen": "2026-07-17",
       "role": "field"
@@ -11131,6 +11121,22 @@
       "role": "field"
     },
     {
+      "id": "afad79c62ee7df00",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "Field Engineer - Civil",
+      "location": "Lake Charles, Louisiana, United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=301521&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-11-23T13:31:25.357+0000",
+      "comp": null,
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-23",
+      "flags": [],
+      "first_seen": "2026-11-23",
+      "role": "field"
+    },
+    {
       "id": "27c3e1c55a3a6527",
       "kind": "direct",
       "company": "Bechtel",
@@ -11241,6 +11247,22 @@
       "flags": [],
       "first_seen": "2026-12-05",
       "role": "systems"
+    },
+    {
+      "id": "fe32fed257ac4d7e",
+      "kind": "direct",
+      "company": "Hill International",
+      "title": "Project Coordinator",
+      "location": "Phoenix, AZ, United States",
+      "url": "https://hcib.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/17165",
+      "posted_date": "2026-12-17",
+      "comp": null,
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-23",
+      "flags": [],
+      "first_seen": "2026-12-20",
+      "role": "unclear"
     }
   ]
 }
