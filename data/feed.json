@@ -1,14 +1,18 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "new_window_days": 7,
   "warnings": [
-    "workday:Accenture: fetch failing (6 runs)",
-    "workday:Mass General Brigham: fetch failing (5 runs)",
-    "workday:PwC: fetch failing (6 runs)",
-    "workday:Moss: fetch failing (4 runs)",
-    "workday:AT&T: fetch failing (5 runs)",
-    "workday:Cleveland Clinic: fetch failing (5 runs)",
-    "workday:AtkinsRéalis: fetch failing (5 runs)"
+    "workday:Accenture: fetch failing (7 runs)",
+    "workday:STV: fetch failing (3 runs)",
+    "workday:NVIDIA: fetch failing (3 runs)",
+    "workday:Intel: fetch failing (3 runs)",
+    "workday:PwC: fetch failing (7 runs)",
+    "workday:Johnson & Johnson: fetch failing (3 runs)",
+    "workday:Moss: fetch failing (5 runs)",
+    "workday:Duke Energy: fetch failing (3 runs)",
+    "workday:AT&T: fetch failing (6 runs)",
+    "workday:Cleveland Clinic: fetch failing (6 runs)",
+    "workday:AtkinsRéalis: fetch failing (6 runs)"
   ],
   "roster": [
     {
@@ -3994,6 +3998,62 @@
       "note": "unknown employer — find direct posting, propose tier",
       "source": "adzuna",
       "first_seen": "2026-12-25"
+    },
+    {
+      "company": "Estuate Inc.",
+      "url": "https://www.adzuna.com/land/ad/5989980767?se=mkqGURsC8hG9T98GgRMdPQ&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-27"
+    },
+    {
+      "company": "TechTu Business Solutions Inc",
+      "url": "https://www.adzuna.com/land/ad/5989970292?se=mkqGURsC8hG9T98GgRMdPQ&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-27"
+    },
+    {
+      "company": "Estuate Inc.",
+      "url": "https://www.adzuna.com/land/ad/6017488290?se=mkqGURsC8hG9T98GgRMdPQ&utm_medium=api&utm_source=55569923&v=34C07F1274EBA64096336D8E76364627EC6EFD4C",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-27"
+    },
+    {
+      "company": "Exl Neo Technologies",
+      "url": "https://www.adzuna.com/land/ad/5964787924?se=mkqGURsC8hG9T98GgRMdPQ&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-27"
+    },
+    {
+      "company": "Tri-State Generation and Transmission Association, Inc.",
+      "url": "https://www.adzuna.com/details/6019914659?utm_medium=api&utm_source=55569923",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-27"
+    },
+    {
+      "company": "Innosoul inc",
+      "url": "https://www.adzuna.com/land/ad/6004343590?se=mkqGURsC8hG9T98GgRMdPQ&utm_medium=api&utm_source=55569923&v=BBE8023F7E43B6CA6F7A47B35209B834DF072FCB",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-27"
+    },
+    {
+      "company": "Metropolitan Transportation Authority",
+      "url": "https://www.adzuna.com/land/ad/5936496971?se=mkqGURsC8hG9T98GgRMdPQ&utm_medium=api&utm_source=55569923&v=71426BFC31F42817863F7D2C6512DA38C1CE82E4",
+      "note": "roster company not yet fingerprinted — verify ATS endpoint",
+      "source": "adzuna",
+      "first_seen": "2026-12-27"
+    },
+    {
+      "company": "AECOM",
+      "url": "https://www.adzuna.com/details/6008690844?utm_medium=api&utm_source=55569923",
+      "note": "unknown employer — find direct posting, propose tier",
+      "source": "adzuna",
+      "first_seen": "2026-12-27"
     }
   ],
   "jobs": [
@@ -4238,25 +4298,6 @@
       ],
       "first_seen": "2026-08-25",
       "role": "unclear",
-      "has_desc": true
-    },
-    {
-      "id": "68c0cac114a3b1d8",
-      "kind": "direct",
-      "company": "Bechtel",
-      "title": "HVAC/Process Duct Subcontract Technical Representative (STR)",
-      "location": "New Albany, Ohio, United States",
-      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=298723&jobPipeline=PhenomCareerSite",
-      "posted_date": "2026-09-01T23:17:04.984+0000",
-      "comp": null,
-      "tier": 1,
-      "status": "active",
-      "gone_date": null,
-      "flags": [
-        "long-posted"
-      ],
-      "first_seen": "2026-09-02",
-      "role": "field",
       "has_desc": true
     },
     {
@@ -5306,7 +5347,7 @@
       "company": "Metropolitan Transportation Authority",
       "title": "Unifier-Advanced Software Engineer",
       "location": "New York City, New York",
-      "url": "https://www.adzuna.com/land/ad/5936496971?se=DlUPJXz98RG7LsmN9Mym0Q&utm_medium=api&utm_source=55569923&v=71426BFC31F42817863F7D2C6512DA38C1CE82E4",
+      "url": "https://www.adzuna.com/land/ad/5936496971?se=mkqGURsC8hG9T98GgRMdPQ&utm_medium=api&utm_source=55569923&v=71426BFC31F42817863F7D2C6512DA38C1CE82E4",
       "posted_date": "2026-10-21T04:51:20Z",
       "comp": "$140,828 - $166,223",
       "tier": 1,
@@ -5425,7 +5466,7 @@
       "company": "TechTu Business Solutions Inc",
       "title": "Solutions Architect  Technical PM - Oracle Primavera Unifier",
       "location": "Pleasanton, Alameda County",
-      "url": "https://www.adzuna.com/land/ad/5989970292?se=BgWwV4oA8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
+      "url": "https://www.adzuna.com/land/ad/5989970292?se=mkqGURsC8hG9T98GgRMdPQ&utm_medium=api&utm_source=55569923&v=EE8CD2C16991DE10A49826A47CB70A2826EAAC3F",
       "posted_date": "2026-12-04T15:15:10Z",
       "comp": null,
       "tier": 1,
@@ -5510,7 +5551,7 @@
       "company": "Exl Neo Technologies",
       "title": "Oracle Unifier SME",
       "location": "US",
-      "url": "https://www.adzuna.com/land/ad/5964787924?se=BgWwV4oA8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
+      "url": "https://www.adzuna.com/land/ad/5964787924?se=mkqGURsC8hG9T98GgRMdPQ&utm_medium=api&utm_source=55569923&v=5FB44EC6EFE1CF5E3EB59BD5C5B6FC4B4C19A48E",
       "posted_date": "2026-11-13T12:04:18Z",
       "comp": null,
       "tier": 1,
@@ -5870,7 +5911,7 @@
       "title": "Change Manager",
       "location": "US-NY-Brooklyn",
       "url": "https://consertus.wd501.myworkdayjobs.com/en-US/consertuscareers/job/US-NY-Brooklyn/Change-Manager_JR1751",
-      "posted_date": "Posted 24 Days Ago",
+      "posted_date": "Posted 26 Days Ago",
       "comp": "Compensation Range: $160,000 - $190,000 annually, based on experience and qualifications",
       "tier": 1,
       "status": "active",
@@ -5988,7 +6029,7 @@
       "company": "Estuate Inc.",
       "title": "Oracle Primavera Unifier- Techno Functional Consultant",
       "location": "Highland Park, Dallas",
-      "url": "https://www.adzuna.com/land/ad/5989980767?se=BgWwV4oA8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
+      "url": "https://www.adzuna.com/land/ad/5989980767?se=mkqGURsC8hG9T98GgRMdPQ&utm_medium=api&utm_source=55569923&v=EE5D0F6DFE3D31BA2A2B11301B373DEB5827B418",
       "posted_date": "2026-12-04T15:19:02Z",
       "comp": null,
       "tier": 1,
@@ -6194,7 +6235,7 @@
       "company": "Innosoul inc",
       "title": "Infrastructure PM",
       "location": "Williams, Tulsa County",
-      "url": "https://www.adzuna.com/land/ad/6004343590?se=BgWwV4oA8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=55569923&v=BBE8023F7E43B6CA6F7A47B35209B834DF072FCB",
+      "url": "https://www.adzuna.com/land/ad/6004343590?se=mkqGURsC8hG9T98GgRMdPQ&utm_medium=api&utm_source=55569923&v=BBE8023F7E43B6CA6F7A47B35209B834DF072FCB",
       "posted_date": "2026-12-14T19:51:23Z",
       "comp": null,
       "tier": 1,
@@ -6229,7 +6270,7 @@
       "title": "Mid-Level Integration/Software Developer",
       "location": "CO-Remote",
       "url": "https://consertus.wd501.myworkdayjobs.com/en-US/consertuscareers/job/CO-Remote/Mid-Level-Integration-Software-Developer_JR1790",
-      "posted_date": "Posted 9 Days Ago",
+      "posted_date": "Posted 11 Days Ago",
       "comp": "compensation range $120,000 - $150,000",
       "tier": 1,
       "status": "active",
@@ -6776,7 +6817,7 @@
       "company": "Estuate Inc.",
       "title": "Senior Oracle Cloud Techno-Functional - Primavera",
       "location": "Highland Park, Dallas",
-      "url": "https://www.adzuna.com/land/ad/6017488290?se=BgWwV4oA8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=55569923&v=34C07F1274EBA64096336D8E76364627EC6EFD4C",
+      "url": "https://www.adzuna.com/land/ad/6017488290?se=mkqGURsC8hG9T98GgRMdPQ&utm_medium=api&utm_source=55569923&v=34C07F1274EBA64096336D8E76364627EC6EFD4C",
       "posted_date": "2026-12-22T17:05:41Z",
       "comp": null,
       "tier": 1,
@@ -6793,7 +6834,7 @@
       "company": "Tri-State Generation and Transmission Association, Inc.",
       "title": "Oracle Primavera Analyst I, II, III or Senior",
       "location": "Westminster, Adams County",
-      "url": "https://www.adzuna.com/land/ad/6019914659?se=BgWwV4oA8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=55569923&v=230DA0F569A3E942B483BF89D1F882DD175B0F12",
+      "url": "https://www.adzuna.com/details/6019914659?utm_medium=api&utm_source=55569923",
       "posted_date": "2026-12-24T08:26:46Z",
       "comp": null,
       "tier": 1,
@@ -6819,6 +6860,25 @@
       "flags": [],
       "first_seen": "2026-12-24",
       "role": "systems",
+      "has_desc": true
+    },
+    {
+      "id": "5209ccfa7ac2ec24",
+      "kind": "board",
+      "company": "AECOM",
+      "title": "Digital Solutions Sr. Manager",
+      "location": "Coral Gables, Miami-Dade County",
+      "url": "https://www.adzuna.com/details/6008690844?utm_medium=api&utm_source=55569923",
+      "posted_date": "2026-12-17T13:38:48Z",
+      "comp": null,
+      "tier": 1,
+      "status": "active",
+      "gone_date": null,
+      "flags": [
+        "new"
+      ],
+      "first_seen": "2026-12-27",
+      "role": "unclear",
       "has_desc": true
     },
     {
@@ -8624,6 +8684,24 @@
       "status": "gone",
       "gone_date": "2026-09-19",
       "flags": [],
+      "first_seen": "2026-09-02",
+      "role": "field"
+    },
+    {
+      "id": "68c0cac114a3b1d8",
+      "kind": "direct",
+      "company": "Bechtel",
+      "title": "HVAC/Process Duct Subcontract Technical Representative (STR)",
+      "location": "New Albany, Ohio, United States",
+      "url": "https://career4.successfactors.com/career?company=Bechtel&career_ns=job_application&career_job_req_id=298723&jobPipeline=PhenomCareerSite",
+      "posted_date": "2026-09-01T23:17:04.984+0000",
+      "comp": null,
+      "tier": 1,
+      "status": "gone",
+      "gone_date": "2026-12-27",
+      "flags": [
+        "long-posted"
+      ],
       "first_seen": "2026-09-02",
       "role": "field"
     },
