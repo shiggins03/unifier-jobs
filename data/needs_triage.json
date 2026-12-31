@@ -3777,5 +3777,19 @@
     "note": "roster company not yet fingerprinted — verify ATS endpoint",
     "source": "adzuna",
     "first_seen": "2026-12-30"
+  },
+  {
+    "company": "Metropolitan Transportation Authority",
+    "url": "https://www.adzuna.com/land/ad/5936496971?se=sLRArkkF8hG9v_p9ITC3vQ&utm_medium=api&utm_source=55569923&v=71426BFC31F42817863F7D2C6512DA38C1CE82E4",
+    "note": "roster company not yet fingerprinted — verify ATS endpoint",
+    "source": "adzuna",
+    "first_seen": "2026-12-31"
+  },
+  {
+    "company": "Leidos",
+    "url": "https://www.adzuna.com/details/6015857854?utm_medium=api&utm_source=55569923",
+    "note": "unknown employer — find direct posting, propose tier",
+    "source": "adzuna",
+    "first_seen": "2026-12-31"
   }
 ]
